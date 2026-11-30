@@ -598,17 +598,17 @@
 <rect x="23" y="1424" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1424" width="309" height="6" rx="3" fill="#fbbf24"/>
 <text x="332" y="1419" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">90h 08m · 46%</text>
 <text x="23" y="1453" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">C#</text>
-<rect x="23" y="1458" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1458" width="200.15028105469472" height="6" rx="3" fill="#fbbf24"/>
-<text x="332" y="1453" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">58h 23m · 30%</text>
+<rect x="23" y="1458" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1458" width="202.48616915054916" height="6" rx="3" fill="#fbbf24"/>
+<text x="332" y="1453" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">59h 04m · 30%</text>
 <text x="23" y="1487" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">Python</text>
-<rect x="23" y="1492" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1492" width="63.31180429717836" height="6" rx="3" fill="#fbbf24"/>
-<text x="332" y="1487" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">18h 28m · 9%</text>
+<rect x="23" y="1492" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1492" width="63.486067453126736" height="6" rx="3" fill="#fbbf24"/>
+<text x="332" y="1487" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">18h 31m · 9%</text>
 <text x="23" y="1521" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">JavaScript</text>
 <rect x="23" y="1526" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1526" width="53.55497207943493" height="6" rx="3" fill="#fbbf24"/>
 <text x="332" y="1521" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">15h 37m · 8%</text>
 <text x="23" y="1555" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">Other</text>
-<rect x="23" y="1560" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1560" width="44.62660404570836" height="6" rx="3" fill="#fbbf24"/>
-<text x="332" y="1555" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">13h 01m · 7%</text>
+<rect x="23" y="1560" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1560" width="42.11645279390555" height="6" rx="3" fill="#fbbf24"/>
+<text x="332" y="1555" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">12h 17m · 6%</text>
 <rect x="366" y="1349" width="353" height="228" rx="16" fill="#121212" stroke="#262626"/>
 <text x="388" y="1379" font-size="11" fill="#b794ff" font-weight="700" text-anchor="start" letter-spacing="1.1">TIME BY EDITOR</text>
 <text x="388" y="1419" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">Claude Code</text>
