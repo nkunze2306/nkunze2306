@@ -1,6 +1,6 @@
 {
   "overlays": [
-    "autumn",
+    "snow",
     "night"
   ],
   "ring": "orbit",
@@ -9,6 +9,14 @@
   "wind": false,
   "reduceMotion": true,
   "options": {
+    "snow": {
+      "flakes": 60,
+      "piles": 2,
+      "wind": 40,
+      "icicles": true,
+      "sparkle": true,
+      "tint": "#dff1ff"
+    },
     "night": {
       "dark": 4,
       "fireflies": 6,
