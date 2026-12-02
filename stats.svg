@@ -18,7 +18,7 @@
 <rect x="1" y="229" width="180.44" height="232" rx="16" fill="#121212" stroke="#262626"/>
 <text x="23" y="259" font-size="11" fill="#34f5a0" font-weight="700" text-anchor="start" letter-spacing="1.1">COMMITS</text>
 <text x="23" y="331" font-size="48" fill="#ffffff" font-weight="800" text-anchor="start">734</text>
-<text x="23" y="355" font-size="12" fill="#9a9a9a" font-weight="400" text-anchor="start">598 in last 12 mo.</text>
+<text x="23" y="355" font-size="12" fill="#9a9a9a" font-weight="400" text-anchor="start">596 in last 12 mo.</text>
 <line x1="23" x2="159.44" y1="379" y2="379" stroke="#262626"/>
 <text x="23" y="407" font-size="9.5" fill="#6a6a6a" font-weight="700" text-anchor="start" letter-spacing="1">TOTAL CONTRIBUTIONS</text>
 <text x="23" y="437" font-size="26" fill="#ffffff" font-weight="700" text-anchor="start">1.051</text>
@@ -710,12 +710,12 @@
 <text x="407.88" y="2045" text-anchor="start"><tspan font-size="32" font-weight="700" fill="#ffffff">13</tspan><tspan font-size="12" font-weight="400" fill="#9a9a9a" dx="6"> own</tspan><tspan font-size="32" font-weight="700" fill="#ffffff" dx="26">11</tspan><tspan font-size="12" font-weight="400" fill="#9a9a9a" dx="6"> contributed to</tspan></text>
 <rect x="1" y="2093" width="353" height="190" rx="16" fill="#121212" stroke="#262626"/>
 <text x="23" y="2123" font-size="11" fill="#fbbf24" font-weight="700" text-anchor="start" letter-spacing="1.1">LANGUAGES · BY CODE</text><text x="332" y="2123" font-size="12" fill="#9a9a9a" font-weight="400" text-anchor="end">Top: Dart</text>
-<rect x="23" y="2145" width="124.92276901304955" height="11" rx="5.5" fill="#00B4AB"/>
-<rect x="151.92276901304956" y="2145" width="72.11008809541757" height="11" rx="5.5" fill="#7355dd"/>
-<rect x="228.0328571084671" y="2145" width="31.285008980026102" height="11" rx="5.5" fill="#8b949e"/>
-<rect x="263.31786608849325" y="2145" width="24.88418903714625" height="11" rx="5.5" fill="#f1e05a"/>
-<rect x="292.2020551256395" y="2145" width="19.18620757968663" height="11" rx="5.5" fill="#e34c26"/>
-<rect x="315.38826270532616" y="2145" width="16.611737294673905" height="11" rx="5.5" fill="#3572A5"/>
+<rect x="23" y="2145" width="124.92340990961127" height="11" rx="5.5" fill="#00B4AB"/>
+<rect x="151.92340990961128" y="2145" width="72.11045804485025" height="11" rx="5.5" fill="#7355dd"/>
+<rect x="228.03386795446153" y="2145" width="31.28516948282993" height="11" rx="5.5" fill="#8b949e"/>
+<rect x="263.31903743729146" y="2145" width="24.884316701552994" height="11" rx="5.5" fill="#f1e05a"/>
+<rect x="292.2033541388445" y="2145" width="19.184823342583734" height="11" rx="5.5" fill="#e34c26"/>
+<rect x="315.3881774814282" y="2145" width="16.611822518571838" height="11" rx="5.5" fill="#3572A5"/>
 <circle cx="27" cy="2189" r="4.5" fill="#00B4AB"/>
 <text x="38" y="2193" text-anchor="start"><tspan font-size="13" font-weight="600" fill="#ffffff">Dart</tspan><tspan font-size="13" font-weight="400" fill="#9a9a9a">  43%</tspan></text>
 <circle cx="181.5" cy="2189" r="4.5" fill="#7355dd"/>
