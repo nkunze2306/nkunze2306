@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:17:41.746Z",
+ "updated": "2026-12-02T00:43:22.985Z",
  "login": "nkunze2306",
  "unlocked": 53,
  "total": 134,
@@ -16,34 +16,34 @@
  "metrics": {
   "followers": 2,
   "issuesClosed": 19,
-  "prsMerged": 93,
+  "prsMerged": 96,
   "ownRepos": 4,
   "stars": 2,
   "forks": 0,
   "maxRepoStars": 2,
   "foreignRepos": 11,
-  "commits": 727,
-  "nightCommits": 31,
+  "commits": 730,
+  "nightCommits": 34,
   "earlyCommits": 1,
   "weekendCommits": 110,
-  "aiCommits": 226,
-  "linesAdded": 153207,
-  "linesDeleted": 33675,
+  "aiCommits": 229,
+  "linesAdded": 153376,
+  "linesDeleted": 33694,
   "handLines": 93588,
   "unicornCommits": 0,
   "christmasCommits": 0,
   "newYearCommits": 0,
   "languages": 20,
-  "topLanguageLines": 62375,
+  "topLanguageLines": 62444,
   "maxCommitsPerDay": 45,
   "activeDays": 168,
   "longestStreak": 13,
   "reviews": 56,
-  "foreignMergedPRs": 80,
+  "foreignMergedPRs": 83,
   "monsterPRs": 17,
   "cleanSweeps": 7,
   "quickdraws": 73,
-  "wakaHours": 217.08388888888888,
+  "wakaHours": 217.15194444444444,
   "marathonHours": 3.511388888888889,
   "consistentDays": 9
  },
@@ -79,7 +79,7 @@
    "unit": "commits",
    "format": null,
    "description": "Total commits you authored",
-   "value": 727,
+   "value": 730,
    "tiers": [
     10,
     100,
@@ -91,7 +91,7 @@
    "level": 3,
    "next": 1000,
    "maxed": false,
-   "progress": 0.727
+   "progress": 0.73
   },
   {
    "id": "streak-keeper",
@@ -214,7 +214,7 @@
    "unit": "night commits",
    "format": null,
    "description": "Commits between 0:00 and 5:00",
-   "value": 31,
+   "value": 34,
    "tiers": [
     50,
     250,
@@ -223,7 +223,7 @@
    "level": 0,
    "next": 50,
    "maxed": false,
-   "progress": 0.62
+   "progress": 0.68
   },
   {
    "id": "early-bird",
@@ -380,7 +380,7 @@
    "unit": "merged PRs",
    "format": null,
    "description": "Merged pull requests",
-   "value": 93,
+   "value": 96,
    "tiers": [
     1,
     10,
@@ -391,7 +391,7 @@
    "level": 3,
    "next": 200,
    "maxed": false,
-   "progress": 0.465
+   "progress": 0.48
   },
   {
    "id": "reviewer",
@@ -555,7 +555,7 @@
    "unit": "merged PRs",
    "format": null,
    "description": "Merged pull requests in repos you do not own",
-   "value": 80,
+   "value": 83,
    "tiers": [
     1,
     5,
@@ -565,7 +565,7 @@
    "level": 3,
    "next": 100,
    "maxed": false,
-   "progress": 0.8
+   "progress": 0.83
   },
   {
    "id": "quickdraw",
@@ -765,7 +765,7 @@
    "unit": "lines",
    "format": null,
    "description": "Lines of code you added",
-   "value": 153207,
+   "value": 153376,
    "tiers": [
     1000,
     10000,
@@ -779,7 +779,7 @@
    "level": 4,
    "next": 500000,
    "maxed": false,
-   "progress": 0.306414
+   "progress": 0.306752
   },
   {
    "id": "refactorer",
@@ -811,7 +811,7 @@
    "unit": "lines",
    "format": null,
    "description": "Lines of code you deleted",
-   "value": 33675,
+   "value": 33694,
    "tiers": [
     1000,
     5000,
@@ -824,7 +824,7 @@
    "level": 3,
    "next": 50000,
    "maxed": false,
-   "progress": 0.6735
+   "progress": 0.67388
   },
   {
    "id": "polyglot",
@@ -901,7 +901,7 @@
    "unit": "lines",
    "format": null,
    "description": "Estimated lines in your biggest language",
-   "value": 62375,
+   "value": 62444,
    "tiers": [
     10000,
     50000,
@@ -911,7 +911,7 @@
    "level": 2,
    "next": 100000,
    "maxed": false,
-   "progress": 0.62375
+   "progress": 0.62444
   },
   {
    "id": "repo-builder",
@@ -1036,7 +1036,7 @@
    "unit": "AI commits",
    "format": null,
    "description": "Commits with an AI co-author",
-   "value": 226,
+   "value": 229,
    "tiers": [
     10,
     50,
@@ -1046,7 +1046,7 @@
    "level": 2,
    "next": 250,
    "maxed": false,
-   "progress": 0.904
+   "progress": 0.916
   },
   {
    "id": "coding-time",
@@ -1079,7 +1079,7 @@
    "unit": "tracked",
    "format": "hours",
    "description": "Coding time tracked by WakaTime",
-   "value": 217.08388888888888,
+   "value": 217.15194444444444,
    "tiers": [
     10,
     50,
@@ -1092,7 +1092,7 @@
    "level": 3,
    "next": 500,
    "maxed": false,
-   "progress": 0.43416777777777776
+   "progress": 0.4343038888888889
   },
   {
    "id": "marathon",
