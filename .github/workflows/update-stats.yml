@@ -32,6 +32,7 @@ jobs:
           token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
           components: stats,achievements,dashboard,road
           wakatime-key: ${{ secrets.WAKATIME_API_KEY }}
+          card-hide-languages: 'Markdown,Java,TOML,C,Text,plist'
           # HSMW GitLab (the token is stored in GITLAB_COM_TOKEN); only commits with these author e-mails count
           gitlab-sources: '[{"host":"https://git.hs-mittweida.de","token":"${{ secrets.GITLAB_COM_TOKEN }}"}]'
           gitlab-author-emails: 'nkunze923@gmail.com,nkunze1@hs-mittweida.de'
