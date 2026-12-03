@@ -45,7 +45,7 @@
 <text x="505.04" y="339" font-size="11.5" fill="#6a6a6a" font-weight="400" text-anchor="start">tracked since 30 Apr 2026</text>
 <line x1="505.04" x2="697" y1="359" y2="359" stroke="#262626"/>
 <text x="505.04" y="385" font-size="12" fill="#9a9a9a" font-weight="400" text-anchor="start">Last 7 days</text>
-<text x="697" y="385" font-size="13" fill="#ffffff" font-weight="700" text-anchor="end">29h 02m</text>
+<text x="697" y="385" font-size="13" fill="#ffffff" font-weight="700" text-anchor="end">29h 04m</text>
 <text x="505.04" y="409" font-size="12" fill="#9a9a9a" font-weight="400" text-anchor="start">Daily average</text>
 <text x="697" y="409" font-size="13" fill="#ffffff" font-weight="700" text-anchor="end">2h 20m</text>
 <text x="505.04" y="433" font-size="12" fill="#9a9a9a" font-weight="400" text-anchor="start">Weekly average</text>
@@ -628,8 +628,8 @@
 <rect x="645.8" y="1328.9" width="21.1" height="48.1" rx="3" fill="#2f3340"/>
 <text x="656.3" y="1322.9" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="middle">3.3h</text>
 <text x="656.3" y="1393" font-size="10.5" fill="#6a6a6a" font-weight="400" text-anchor="middle">2</text>
-<rect x="672.9" y="1353.4" width="21.1" height="23.6" rx="3" fill="#2f3340"/>
-<text x="683.4" y="1347.4" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="middle">1.6h</text>
+<rect x="672.9" y="1352.9" width="21.1" height="24.1" rx="3" fill="#2f3340"/>
+<text x="683.4" y="1346.9" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="middle">1.6h</text>
 <text x="683.4" y="1393" font-size="10.5" fill="#6a6a6a" font-weight="400" text-anchor="middle">3</text>
 <rect x="1" y="1429" width="353" height="228" rx="16" fill="#121212" stroke="#262626"/>
 <text x="23" y="1459" font-size="11" fill="#fbbf24" font-weight="700" text-anchor="start" letter-spacing="1.1">TIME BY LANGUAGE</text>
@@ -654,8 +654,8 @@
 <rect x="388" y="1504" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="388" y="1504" width="309" height="6" rx="3" fill="#b794ff"/>
 <text x="697" y="1499" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">156h 23m · 64%</text>
 <text x="388" y="1533" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">Android Studio</text>
-<rect x="388" y="1538" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="388" y="1538" width="112.72655395131379" height="6" rx="3" fill="#b794ff"/>
-<text x="697" y="1533" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">57h 03m · 23%</text>
+<rect x="388" y="1538" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="388" y="1538" width="112.79461659253366" height="6" rx="3" fill="#b794ff"/>
+<text x="697" y="1533" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">57h 05m · 23%</text>
 <text x="388" y="1567" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">Rider</text>
 <rect x="388" y="1572" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="388" y="1572" width="59.15851084994813" height="6" rx="3" fill="#b794ff"/>
 <text x="697" y="1567" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">29h 56m · 12%</text>
