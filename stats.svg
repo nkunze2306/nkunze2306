@@ -723,8 +723,8 @@
 <text x="681.4" y="1891" font-size="10.5" fill="#6a6a6a" font-weight="400" text-anchor="middle">10</text>
 <rect x="1" y="1933" width="197.78" height="108" rx="16" fill="#121212" stroke="#262626"/>
 <text x="23" y="1963" font-size="11" fill="#38bdf8" font-weight="700" text-anchor="start" letter-spacing="1.1">PULL REQUESTS</text>
-<text x="23" y="2005" text-anchor="start"><tspan font-size="32" font-weight="700" fill="#ffffff">116</tspan><tspan font-size="12" font-weight="400" fill="#9a9a9a" dx="9">105 merged · 91%</tspan></text>
-<rect x="23" y="2021" width="153.78" height="7" rx="3.5" fill="#2a2a2a"/><rect x="23" y="2021" width="139.19741379310344" height="7" rx="3.5" fill="#38bdf8"/>
+<text x="23" y="2005" text-anchor="start"><tspan font-size="32" font-weight="700" fill="#ffffff">116</tspan><tspan font-size="12" font-weight="400" fill="#9a9a9a" dx="9">106 merged · 91%</tspan></text>
+<rect x="23" y="2021" width="153.78" height="7" rx="3.5" fill="#2a2a2a"/><rect x="23" y="2021" width="140.52310344827586" height="7" rx="3.5" fill="#38bdf8"/>
 <rect x="210.78" y="1933" width="197.78" height="108" rx="16" fill="#121212" stroke="#262626"/>
 <text x="232.78" y="1963" font-size="11" fill="#ff5c9a" font-weight="700" text-anchor="start" letter-spacing="1.1">ISSUES</text>
 <text x="232.78" y="2005" text-anchor="start"><tspan font-size="32" font-weight="700" fill="#ffffff">158</tspan><tspan font-size="12" font-weight="400" fill="#9a9a9a" dx="9">19 closed · 12%</tspan></text>
