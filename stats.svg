@@ -753,12 +753,12 @@
 <text x="407.88" y="2125" text-anchor="start"><tspan font-size="32" font-weight="700" fill="#ffffff">13</tspan><tspan font-size="12" font-weight="400" fill="#9a9a9a" dx="6"> own</tspan><tspan font-size="32" font-weight="700" fill="#ffffff" dx="26">12</tspan><tspan font-size="12" font-weight="400" fill="#9a9a9a" dx="6"> contributed to</tspan></text>
 <rect x="1" y="2173" width="353" height="190" rx="16" fill="#121212" stroke="#262626"/>
 <text x="23" y="2203" font-size="11" fill="#fbbf24" font-weight="700" text-anchor="start" letter-spacing="1.1">LANGUAGES · BY CODE</text><text x="332" y="2203" font-size="12" fill="#9a9a9a" font-weight="400" text-anchor="end">Top: Dart</text>
-<rect x="23" y="2225" width="147.1549374485274" height="11" rx="5.5" fill="#00B4AB"/>
-<rect x="174.1549374485274" y="2225" width="59.91198984067486" height="11" rx="5.5" fill="#7355dd"/>
-<rect x="238.06692728920225" y="2225" width="27.271405724201088" height="11" rx="5.5" fill="#4ade80"/>
-<rect x="269.33833301340337" y="2225" width="22.637928697582225" height="11" rx="5.5" fill="#f1e05a"/>
-<rect x="295.97626171098557" y="2225" width="16.35041604658731" height="11" rx="5.5" fill="#3572A5"/>
-<rect x="316.3266777575729" y="2225" width="15.673322242427119" height="11" rx="5.5" fill="#e34c26"/>
+<rect x="23" y="2225" width="147.1548615142485" height="11" rx="5.5" fill="#00B4AB"/>
+<rect x="174.1548615142485" y="2225" width="59.911958925139004" height="11" rx="5.5" fill="#7355dd"/>
+<rect x="238.0668204393875" y="2225" width="27.271391651723707" height="11" rx="5.5" fill="#4ade80"/>
+<rect x="269.3382120911112" y="2225" width="22.63791701605239" height="11" rx="5.5" fill="#f1e05a"/>
+<rect x="295.97612910716356" y="2225" width="16.350407609513613" height="11" rx="5.5" fill="#3572A5"/>
+<rect x="316.3265367166772" y="2225" width="15.673463283322798" height="11" rx="5.5" fill="#e34c26"/>
 <circle cx="27" cy="2269" r="4.5" fill="#00B4AB"/>
 <text x="38" y="2273" text-anchor="start"><tspan font-size="13" font-weight="600" fill="#ffffff">Dart</tspan><tspan font-size="13" font-weight="400" fill="#9a9a9a">  51%</tspan></text>
 <circle cx="181.5" cy="2269" r="4.5" fill="#7355dd"/>
