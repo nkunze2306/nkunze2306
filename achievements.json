@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T11:15:46.571Z",
+ "updated": "2026-12-13T12:22:03.559Z",
  "login": "nkunze2306",
  "unlocked": 56,
  "total": 134,
@@ -16,7 +16,7 @@
  "metrics": {
   "followers": 2,
   "issuesClosed": 19,
-  "prsMerged": 107,
+  "prsMerged": 108,
   "ownRepos": 4,
   "stars": 2,
   "forks": 0,
@@ -39,7 +39,7 @@
   "activeDays": 177,
   "longestStreak": 13,
   "reviews": 57,
-  "foreignMergedPRs": 90,
+  "foreignMergedPRs": 91,
   "monsterPRs": 18,
   "cleanSweeps": 7,
   "quickdraws": 78,
@@ -380,7 +380,7 @@
    "unit": "merged PRs",
    "format": null,
    "description": "Merged pull requests",
-   "value": 107,
+   "value": 108,
    "tiers": [
     1,
     10,
@@ -391,7 +391,7 @@
    "level": 3,
    "next": 200,
    "maxed": false,
-   "progress": 0.535
+   "progress": 0.54
   },
   {
    "id": "reviewer",
@@ -555,7 +555,7 @@
    "unit": "merged PRs",
    "format": null,
    "description": "Merged pull requests in repos you do not own",
-   "value": 90,
+   "value": 91,
    "tiers": [
     1,
     5,
@@ -565,7 +565,7 @@
    "level": 3,
    "next": 100,
    "maxed": false,
-   "progress": 0.9
+   "progress": 0.91
   },
   {
    "id": "quickdraw",
