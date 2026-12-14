@@ -1,5 +1,5 @@
 <a href="https://nkunze2306.github.io/nkunze2306/#achievements=all">
-  <img src="https://raw.githubusercontent.com/nkunze2306/nkunze2306/9b42c4625969243817fc8ba72157dc37794539d2/stats.svg" alt="Hey, I'm Nicolas Kunze. I'm a frontend dev &amp; AI engineer building AI tools, mobile apps, games and interactive experiences. Studying Media Computer Science and Interactive Entertainment at HSMW (University of Applied Sciences Mittweida) in Saxony, Germany. GitHub all-time stats and achievements." width="100%">
+  <img src="https://raw.githubusercontent.com/nkunze2306/nkunze2306/e001053a144f647b847ceb380defe11b86bf01e7/stats.svg" alt="Hey, I'm Nicolas Kunze. I'm a frontend dev &amp; AI engineer building AI tools, mobile apps, games and interactive experiences. Studying Media Computer Science and Interactive Entertainment at HSMW (University of Applied Sciences Mittweida) in Saxony, Germany. GitHub all-time stats and achievements." width="100%">
 </a>
 
 <p align="center">
