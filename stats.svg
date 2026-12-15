@@ -18,21 +18,21 @@
 <text x="295.34999999999997" y="193" font-size="12.5" text-anchor="middle"><tspan fill="#fff" font-weight="700">2</tspan><tspan fill="#9a9a9a"> followers</tspan></text>
 <rect x="1" y="229" width="180.44" height="232" rx="16" fill="#121212" stroke="#262626"/>
 <text x="23" y="259" font-size="11" fill="#34f5a0" font-weight="700" text-anchor="start" letter-spacing="1.1">COMMITS</text>
-<text x="23" y="331" font-size="48" fill="#ffffff" font-weight="800" text-anchor="start">830</text>
-<text x="23" y="355" font-size="12" fill="#9a9a9a" font-weight="400" text-anchor="start">658 in last 12 mo.</text>
+<text x="23" y="331" font-size="48" fill="#ffffff" font-weight="800" text-anchor="start">832</text>
+<text x="23" y="355" font-size="12" fill="#9a9a9a" font-weight="400" text-anchor="start">660 in last 12 mo.</text>
 <line x1="23" x2="159.44" y1="379" y2="379" stroke="#262626"/>
 <text x="23" y="407" font-size="9.5" fill="#6a6a6a" font-weight="700" text-anchor="start" letter-spacing="1">TOTAL CONTRIBUTIONS</text>
-<text x="23" y="437" font-size="26" fill="#ffffff" font-weight="700" text-anchor="start">1.173</text>
+<text x="23" y="437" font-size="26" fill="#ffffff" font-weight="700" text-anchor="start">1.175</text>
 <rect x="193.44" y="229" width="277.6" height="232" rx="16" fill="#121212" stroke="#262626"/>
 <text x="215.44" y="259" font-size="11" fill="#ff5c9a" font-weight="700" text-anchor="start" letter-spacing="1.1">LINES OF CODE</text><text x="449.04" y="259" font-size="12" fill="#9a9a9a" font-weight="400" text-anchor="end">net +133k</text>
 <text x="215.44" y="311" text-anchor="start"><tspan font-size="32" font-weight="800" fill="#34f5a0">+173k</tspan><tspan font-size="32" font-weight="800" fill="#ff5c9a" dx="18">−40k</tspan></text>
 <text x="215.44" y="331" font-size="11.5" fill="#6a6a6a" font-weight="400" text-anchor="start">added / removed</text>
-<rect x="215.44" y="343" width="143.48921008947733" height="10" rx="5" fill="#34f5a0"/>
-<rect x="362.92921008947735" y="343" width="86.1107899105227" height="10" rx="5" fill="#b794ff"/>
+<rect x="215.44" y="343" width="143.5360021273275" height="10" rx="5" fill="#34f5a0"/>
+<rect x="362.9760021273275" y="343" width="86.06399787267253" height="10" rx="5" fill="#b794ff"/>
 <circle cx="219.44" cy="372" r="4" fill="#34f5a0"/>
-<text x="228.44" y="376" text-anchor="start"><tspan font-size="12" font-weight="700" fill="#ffffff">Human</tspan><tspan font-size="12" font-weight="400" fill="#9a9a9a">  62%</tspan></text>
+<text x="228.44" y="376" text-anchor="start"><tspan font-size="12" font-weight="700" fill="#ffffff">Human</tspan><tspan font-size="12" font-weight="400" fill="#9a9a9a">  63%</tspan></text>
 <circle cx="336.24" cy="372" r="4" fill="#b794ff"/>
-<text x="345.24" y="376" text-anchor="start"><tspan font-size="12" font-weight="700" fill="#ffffff">AI-assisted</tspan><tspan font-size="12" font-weight="400" fill="#9a9a9a">  38%</tspan></text>
+<text x="345.24" y="376" text-anchor="start"><tspan font-size="12" font-weight="700" fill="#ffffff">AI-assisted</tspan><tspan font-size="12" font-weight="400" fill="#9a9a9a">  37%</tspan></text>
 <line x1="215.44" x2="449.04" y1="395" y2="395" stroke="#262626"/>
 <text x="215.44" y="417" font-size="9" fill="#6a6a6a" font-weight="700" text-anchor="start" letter-spacing="0.8">PROCESSED</text>
 <text x="215.44" y="441" font-size="17" fill="#ffffff" font-weight="700" text-anchor="start">213k</text>
@@ -42,33 +42,33 @@
 <text x="371.17333333333335" y="441" font-size="17" fill="#ffffff" font-weight="700" text-anchor="start">815k</text>
 <rect x="483.04" y="229" width="235.96" height="232" rx="16" fill="#121212" stroke="#262626"/>
 <text x="505.04" y="259" font-size="11" fill="#38bdf8" font-weight="700" text-anchor="start" letter-spacing="1.1">CODING TIME · ALL-TIME</text>
-<text x="505.04" y="317" font-size="32" fill="#ffffff" font-weight="800" text-anchor="start">252h 04m</text>
+<text x="505.04" y="317" font-size="32" fill="#ffffff" font-weight="800" text-anchor="start">252h 31m</text>
 <text x="505.04" y="339" font-size="11.5" fill="#6a6a6a" font-weight="400" text-anchor="start">tracked since 30 Apr 2026</text>
 <line x1="505.04" x2="697" y1="359" y2="359" stroke="#262626"/>
 <text x="505.04" y="385" font-size="12" fill="#9a9a9a" font-weight="400" text-anchor="start">Last 7 days</text>
-<text x="697" y="385" font-size="13" fill="#ffffff" font-weight="700" text-anchor="end">19h 40m</text>
+<text x="697" y="385" font-size="13" fill="#ffffff" font-weight="700" text-anchor="end">20h 06m</text>
 <text x="505.04" y="409" font-size="12" fill="#9a9a9a" font-weight="400" text-anchor="start">Daily average</text>
 <text x="697" y="409" font-size="13" fill="#ffffff" font-weight="700" text-anchor="end">2h 22m</text>
 <text x="505.04" y="433" font-size="12" fill="#9a9a9a" font-weight="400" text-anchor="start">Weekly average</text>
-<text x="697" y="433" font-size="13" fill="#ffffff" font-weight="700" text-anchor="end">7h 42m</text>
+<text x="697" y="433" font-size="13" fill="#ffffff" font-weight="700" text-anchor="end">7h 43m</text>
 <rect x="1" y="473" width="718" height="222" rx="16" fill="#121212" stroke="#262626"/>
-<text x="23" y="503" font-size="11" fill="#ff5c9a" font-weight="700" text-anchor="start" letter-spacing="1.1">LINES OF CODE · BY LANGUAGE</text><text x="697" y="503" font-size="12" fill="#9a9a9a" font-weight="400" text-anchor="end">144k counted · estimated for small commits</text>
-<rect x="23" y="517" width="169.28646583231807" height="10" rx="3" fill="#7355dd"/>
-<rect x="194.28646583231807" y="517" width="109.53081736626426" height="10" rx="3" fill="#00B4AB"/>
-<rect x="305.81728319858234" y="517" width="64.70758112747814" height="10" rx="3" fill="#f1e05a"/>
-<rect x="372.5248643260605" y="517" width="63.52893454424631" height="10" rx="3" fill="#3572A5"/>
-<rect x="438.05379887030676" y="517" width="40.05133458854801" height="10" rx="3" fill="#e34c26"/>
-<rect x="480.10513345885477" y="517" width="31.224484992800974" height="10" rx="3" fill="#e38c00"/>
-<rect x="513.3296184516557" y="517" width="29.005856130246983" height="10" rx="3" fill="#38bdf8"/>
-<rect x="544.3354745819028" y="517" width="24.191604828884707" height="10" rx="3" fill="#F05138"/>
-<rect x="570.5270794107875" y="517" width="21.682647580019935" height="10" rx="3" fill="#ff9f1c"/>
-<rect x="594.2097269908074" y="517" width="18.26803909624543" height="10" rx="3" fill="#A97BFF"/>
-<rect x="614.4777660870528" y="517" width="15.100426403809948" height="10" rx="3" fill="#f9a8d4"/>
-<rect x="631.5781924908628" y="517" width="10.238509247978735" height="10" rx="3" fill="#3178c6"/>
-<rect x="643.8167017388415" y="517" width="9.428189722006866" height="10" rx="3" fill="#e879f9"/>
-<rect x="655.2448914608484" y="517" width="6.390574814486655" height="10" rx="2.7968582714955517" fill="#f34b7d"/>
-<rect x="663.635466275335" y="517" width="1.238329272344667" height="10" rx="1.0794430907815558" fill="#89e051"/>
-<rect x="666.8737955476797" y="517" width="28.1262044523203" height="10" rx="3" fill="#d6b48c"/>
+<text x="23" y="503" font-size="11" fill="#ff5c9a" font-weight="700" text-anchor="start" letter-spacing="1.1">LINES OF CODE · BY LANGUAGE</text><text x="697" y="503" font-size="12" fill="#9a9a9a" font-weight="400" text-anchor="end">145k counted · estimated for small commits</text>
+<rect x="23" y="517" width="169.1758728270118" height="10" rx="3" fill="#7355dd"/>
+<rect x="194.1758728270118" y="517" width="109.86655275700579" height="10" rx="3" fill="#00B4AB"/>
+<rect x="306.04242558401756" y="517" width="64.6700447568121" height="10" rx="3" fill="#f1e05a"/>
+<rect x="372.71247034082967" y="517" width="63.48784233427182" height="10" rx="3" fill="#3572A5"/>
+<rect x="438.2003126751015" y="517" width="40.02567117924169" height="10" rx="3" fill="#e34c26"/>
+<rect x="480.22598385434316" y="517" width="31.204622334133468" height="10" rx="3" fill="#e38c00"/>
+<rect x="513.4306061884766" y="517" width="28.987451490394925" height="10" rx="3" fill="#38bdf8"/>
+<rect x="544.4180576788716" y="517" width="24.176363975954455" height="10" rx="3" fill="#F05138"/>
+<rect x="570.5944216548261" y="517" width="21.669055541336064" height="10" rx="3" fill="#ff9f1c"/>
+<rect x="594.2634771961622" y="517" width="18.256691039644714" height="10" rx="3" fill="#A97BFF"/>
+<rect x="614.5201682358069" y="517" width="15.091160010791441" height="10" rx="3" fill="#f9a8d4"/>
+<rect x="631.6113282465983" y="517" width="10.232437966505026" height="10" rx="3" fill="#3178c6"/>
+<rect x="643.8437662131033" y="517" width="9.422650959123956" height="10" rx="3" fill="#e879f9"/>
+<rect x="655.2664171722273" y="517" width="6.387032284395991" height="10" rx="2.795677428131997" fill="#f34b7d"/>
+<rect x="663.6534494566233" y="517" width="1.2381726492297265" height="10" rx="1.0793908830765755" fill="#89e051"/>
+<rect x="666.891622105853" y="517" width="28.108377894147026" height="10" rx="3" fill="#d6b48c"/>
 <circle cx="27" cy="546" r="4" fill="#7355dd"/>
 <text x="36" y="550" font-size="12" fill="#ffffff" font-weight="700" text-anchor="start">C#</text>
 <text x="36" y="567" font-size="11" fill="#6a6a6a" font-weight="400" text-anchor="start">39k · 27%</text>
@@ -123,25 +123,25 @@
 <text x="23" y="737" font-size="11" fill="#38bdf8" font-weight="700" text-anchor="start" letter-spacing="1.1">ACHIEVEMENTS · HIGHLIGHTS</text><text x="697" y="737" font-size="12" fill="#9a9a9a" font-weight="400" text-anchor="end">57 / 134 unlocked</text>
 <text x="251" y="737" font-size="10" fill="#6a6a6a" font-weight="400" text-anchor="start">GitHub Achievements by niounze</text>
 <rect x="17" y="753" width="224.66666666666666" height="62" rx="13" fill="#19211a" stroke="#3fb950" stroke-opacity="1" stroke-width="1.3"/><path d="M23 759h5v1.4h-5zM23 759v5h1.4v-5zM235.66666666666666 759h-5v1.4h5zM235.66666666666666 759v5h-1.4v-5zM23 809h5v-1.4h-5zM23 809v-5h1.4v5zM235.66666666666666 809h-5v-1.4h5zM235.66666666666666 809v-5h-1.4v5z" fill="#3fb950" fill-opacity="0.85"/>
-<circle cx="46" cy="784" r="21" fill="none" stroke="#6b8cff" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="1.5 3"/><circle cx="46" cy="784" r="17" fill="none" stroke="#2a2a2a" stroke-width="2"/><circle cx="46" cy="784" r="17" fill="none" stroke="#6b8cff" stroke-width="2" stroke-linecap="round" stroke-dasharray="53.8 106.8" stroke-dashoffset="0.0" transform="rotate(-90 46 784)"/><circle cx="45.6" cy="801.0" r="6" fill="#6b8cff" fill-opacity="0.18"/><circle cx="45.6" cy="801.0" r="3.2" fill="#6b8cff"/>
+<circle cx="46" cy="784" r="21" fill="none" stroke="#6b8cff" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="1.5 3"/><circle cx="46" cy="784" r="17" fill="none" stroke="#2a2a2a" stroke-width="2"/><circle cx="46" cy="784" r="17" fill="none" stroke="#6b8cff" stroke-width="2" stroke-linecap="round" stroke-dasharray="53.9 106.8" stroke-dashoffset="0.0" transform="rotate(-90 46 784)"/><circle cx="45.5" cy="801.0" r="6" fill="#6b8cff" fill-opacity="0.18"/><circle cx="45.5" cy="801.0" r="3.2" fill="#6b8cff"/>
 <g shape-rendering="crispEdges"><rect x="37.97" y="776.64" width="16.09" height="1.37" fill="#c9822a"/><rect x="39.31" y="777.98" width="1.37" height="1.37" fill="#c9822a"/><rect x="40.65" y="777.98" width="10.74" height="1.37" fill="#cfe9ff"/><rect x="51.36" y="777.98" width="1.37" height="1.37" fill="#c9822a"/><rect x="40.65" y="779.31" width="1.37" height="1.37" fill="#c9822a"/><rect x="41.98" y="779.31" width="8.06" height="1.37" fill="#cfe9ff"/><rect x="50.02" y="779.31" width="1.37" height="1.37" fill="#c9822a"/><rect x="41.98" y="780.65" width="1.37" height="1.37" fill="#c9822a"/><rect x="43.32" y="780.65" width="5.38" height="1.37" fill="#ffd34e"/><rect x="48.68" y="780.65" width="1.37" height="1.37" fill="#c9822a"/><rect x="43.32" y="781.99" width="1.37" height="1.37" fill="#c9822a"/><rect x="44.66" y="781.99" width="2.71" height="1.37" fill="#ffd34e"/><rect x="47.34" y="781.99" width="1.37" height="1.37" fill="#c9822a"/><rect x="44.66" y="783.33" width="2.71" height="1.37" fill="#c9822a"/><rect x="43.32" y="784.67" width="1.37" height="1.37" fill="#c9822a"/><rect x="44.66" y="784.67" width="2.71" height="1.37" fill="#ffd34e"/><rect x="47.34" y="784.67" width="1.37" height="1.37" fill="#c9822a"/><rect x="41.98" y="786.01" width="1.37" height="1.37" fill="#c9822a"/><rect x="43.32" y="786.01" width="5.38" height="1.37" fill="#ffd34e"/><rect x="48.68" y="786.01" width="1.37" height="1.37" fill="#c9822a"/><rect x="40.65" y="787.35" width="1.37" height="1.37" fill="#c9822a"/><rect x="41.98" y="787.35" width="8.06" height="1.37" fill="#ffd34e"/><rect x="50.02" y="787.35" width="1.37" height="1.37" fill="#c9822a"/><rect x="39.31" y="788.69" width="1.37" height="1.37" fill="#c9822a"/><rect x="40.65" y="788.69" width="10.74" height="1.37" fill="#ffd34e"/><rect x="51.36" y="788.69" width="1.37" height="1.37" fill="#c9822a"/><rect x="37.97" y="790.02" width="16.09" height="1.37" fill="#c9822a"/></g><circle cx="58.6" cy="796.6" r="6.5" fill="#0b0b0b" stroke="#6b8cff" stroke-width="1.3"/><text x="58.58" y="799.98" font-size="9" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
 <text x="73" y="775" font-size="12.5" fill="#ffffff" font-weight="700" text-anchor="start">Coding Time</text>
 <rect x="182.66666666666666" y="762" width="45" height="17" rx="8.5" fill="#6b8cff" fill-opacity="0.11" stroke="#6b8cff" stroke-opacity="0.5"/><text x="205.16666666666666" y="774" font-size="9.5" fill="#6b8cff" font-weight="700" text-anchor="middle">3 / 7</text>
-<rect x="73" y="784" width="154.66666666666666" height="5" rx="2.5" fill="#2a2a2a"/><rect x="73" y="784" width="77.89331259259258" height="5" rx="2.5" fill="#6b8cff"/>
-<text x="73" y="804" font-size="10.5" fill="#9a9a9a" font-weight="400" text-anchor="start">252h / 500h tracked</text><text x="227.66666666666666" y="804" font-size="10.5" fill="#9a9a9a" font-weight="400" text-anchor="end">50%</text>
+<rect x="73" y="784" width="154.66666666666666" height="5" rx="2.5" fill="#2a2a2a"/><rect x="73" y="784" width="78.11096296296296" height="5" rx="2.5" fill="#6b8cff"/>
+<text x="73" y="804" font-size="10.5" fill="#9a9a9a" font-weight="400" text-anchor="start">253h / 500h tracked</text><text x="227.66666666666666" y="804" font-size="10.5" fill="#9a9a9a" font-weight="400" text-anchor="end">50%</text>
 <rect x="246.16666666666666" y="751.5" width="227.66666666666666" height="65" rx="14.5" fill="none" stroke="#58a6ff" stroke-opacity="0.22" stroke-width="3"/><rect x="247.66666666666666" y="753" width="224.66666666666666" height="62" rx="13" fill="#1b2026" stroke="#58a6ff" stroke-opacity="1" stroke-width="1.3"/><rect x="251.66666666666666" y="757" width="216.66666666666666" height="54" rx="9.5" fill="none" stroke="#58a6ff" stroke-opacity="0.38"/>
-<circle cx="276.66666666666663" cy="784" r="21" fill="none" stroke="#ff5c9a" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="1.5 3"/><circle cx="276.66666666666663" cy="784" r="17" fill="none" stroke="#2a2a2a" stroke-width="2"/><circle cx="276.66666666666663" cy="784" r="17" fill="none" stroke="#ff5c9a" stroke-width="2" stroke-linecap="round" stroke-dasharray="36.9 106.8" stroke-dashoffset="0.0" transform="rotate(-90 276.66666666666663 784)"/><circle cx="290.7" cy="793.6" r="6" fill="#ff5c9a" fill-opacity="0.18"/><circle cx="290.7" cy="793.6" r="3.2" fill="#ff5c9a"/>
+<circle cx="276.66666666666663" cy="784" r="21" fill="none" stroke="#ff5c9a" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="1.5 3"/><circle cx="276.66666666666663" cy="784" r="17" fill="none" stroke="#2a2a2a" stroke-width="2"/><circle cx="276.66666666666663" cy="784" r="17" fill="none" stroke="#ff5c9a" stroke-width="2" stroke-linecap="round" stroke-dasharray="37.0 106.8" stroke-dashoffset="0.0" transform="rotate(-90 276.66666666666663 784)"/><circle cx="290.7" cy="793.6" r="6" fill="#ff5c9a" fill-opacity="0.18"/><circle cx="290.7" cy="793.6" r="3.2" fill="#ff5c9a"/>
 <g shape-rendering="crispEdges"><rect x="271.31" y="780.65" width="1.37" height="1.37" fill="#4fd8ff"/><rect x="278.01" y="780.65" width="1.37" height="1.37" fill="#ff9f43"/><rect x="280.68" y="780.65" width="1.37" height="1.37" fill="#4fd8ff"/><rect x="269.97" y="781.99" width="1.37" height="1.37" fill="#4fd8ff"/><rect x="276.67" y="781.99" width="1.37" height="1.37" fill="#ff9f43"/><rect x="282.02" y="781.99" width="1.37" height="1.37" fill="#4fd8ff"/><rect x="268.63" y="783.33" width="1.37" height="1.37" fill="#4fd8ff"/><rect x="276.67" y="783.33" width="1.37" height="1.37" fill="#ff9f43"/><rect x="283.36" y="783.33" width="1.37" height="1.37" fill="#4fd8ff"/><rect x="269.97" y="784.67" width="1.37" height="1.37" fill="#4fd8ff"/><rect x="275.33" y="784.67" width="1.37" height="1.37" fill="#ff9f43"/><rect x="282.02" y="784.67" width="1.37" height="1.37" fill="#4fd8ff"/><rect x="271.31" y="786.01" width="1.37" height="1.37" fill="#4fd8ff"/><rect x="275.33" y="786.01" width="1.37" height="1.37" fill="#ff9f43"/><rect x="280.68" y="786.01" width="1.37" height="1.37" fill="#4fd8ff"/></g><circle cx="289.2" cy="796.6" r="6.5" fill="#0b0b0b" stroke="#ff5c9a" stroke-width="1.3"/><text x="289.2466666666666" y="799.98" font-size="9" fill="#ffffff" font-weight="700" text-anchor="middle">4</text>
 <text x="303.66666666666663" y="775" font-size="12.5" fill="#ffffff" font-weight="700" text-anchor="start">Line Machine</text>
 <rect x="413.3333333333333" y="762" width="45" height="17" rx="8.5" fill="#ff5c9a" fill-opacity="0.11" stroke="#ff5c9a" stroke-opacity="0.5"/><text x="435.8333333333333" y="774" font-size="9.5" fill="#ff5c9a" font-weight="700" text-anchor="middle">4 / 8</text>
-<rect x="303.66666666666663" y="784" width="154.66666666666669" height="5" rx="2.5" fill="#2a2a2a"/><rect x="303.66666666666663" y="784" width="53.481568" height="5" rx="2.5" fill="#ff5c9a"/>
+<rect x="303.66666666666663" y="784" width="154.66666666666669" height="5" rx="2.5" fill="#2a2a2a"/><rect x="303.66666666666663" y="784" width="53.51064533333334" height="5" rx="2.5" fill="#ff5c9a"/>
 <text x="303.66666666666663" y="804" font-size="10.5" fill="#9a9a9a" font-weight="400" text-anchor="start">173k / 500k lines</text><text x="458.3333333333333" y="804" font-size="10.5" fill="#9a9a9a" font-weight="400" text-anchor="end">34%</text>
 <rect x="476.8333333333333" y="751.5" width="227.66666666666666" height="65" rx="14.5" fill="none" stroke="#58a6ff" stroke-opacity="0.22" stroke-width="3"/><rect x="478.3333333333333" y="753" width="224.66666666666666" height="62" rx="13" fill="#1b2026" stroke="#58a6ff" stroke-opacity="1" stroke-width="1.3"/><rect x="482.3333333333333" y="757" width="216.66666666666666" height="54" rx="9.5" fill="none" stroke="#58a6ff" stroke-opacity="0.38"/>
-<circle cx="507.3333333333333" cy="784" r="21" fill="none" stroke="#ff5c9a" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="1.5 3"/><circle cx="507.3333333333333" cy="784" r="17" fill="none" stroke="#2a2a2a" stroke-width="2"/><circle cx="507.3333333333333" cy="784" r="17" fill="none" stroke="#ff5c9a" stroke-width="2" stroke-linecap="round" stroke-dasharray="46.2 106.8" stroke-dashoffset="0.0" transform="rotate(-90 507.3333333333333 784)"/><circle cx="514.4" cy="799.5" r="6" fill="#ff5c9a" fill-opacity="0.18"/><circle cx="514.4" cy="799.5" r="3.2" fill="#ff5c9a"/>
+<circle cx="507.3333333333333" cy="784" r="21" fill="none" stroke="#ff5c9a" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="1.5 3"/><circle cx="507.3333333333333" cy="784" r="17" fill="none" stroke="#2a2a2a" stroke-width="2"/><circle cx="507.3333333333333" cy="784" r="17" fill="none" stroke="#ff5c9a" stroke-width="2" stroke-linecap="round" stroke-dasharray="46.2 106.8" stroke-dashoffset="0.0" transform="rotate(-90 507.3333333333333 784)"/><circle cx="514.3" cy="799.5" r="6" fill="#ff5c9a" fill-opacity="0.18"/><circle cx="514.3" cy="799.5" r="3.2" fill="#ff5c9a"/>
 <g shape-rendering="crispEdges"><rect x="512.69" y="776.64" width="2.71" height="1.37" fill="#ff8fa8"/><rect x="511.35" y="777.98" width="2.71" height="1.37" fill="#ff8fa8"/><rect x="510.01" y="779.31" width="2.71" height="1.37" fill="#c9ced6"/><rect x="508.67" y="780.65" width="1.37" height="1.37" fill="#ffd34e"/><rect x="510.01" y="780.65" width="1.37" height="1.37" fill="#ff9f43"/><rect x="507.33" y="781.99" width="1.37" height="1.37" fill="#ffd34e"/><rect x="508.67" y="781.99" width="1.37" height="1.37" fill="#ff9f43"/><rect x="505.99" y="783.33" width="1.37" height="1.37" fill="#ffd34e"/><rect x="507.33" y="783.33" width="1.37" height="1.37" fill="#ff9f43"/><rect x="504.66" y="784.67" width="1.37" height="1.37" fill="#ffd34e"/><rect x="505.99" y="784.67" width="1.37" height="1.37" fill="#ff9f43"/><rect x="503.32" y="786.01" width="1.37" height="1.37" fill="#ffd34e"/><rect x="504.66" y="786.01" width="1.37" height="1.37" fill="#ff9f43"/><rect x="501.98" y="787.35" width="1.37" height="1.37" fill="#f0d9a8"/><rect x="503.32" y="787.35" width="1.37" height="1.37" fill="#444444"/><rect x="500.64" y="788.69" width="2.71" height="1.37" fill="#444444"/><rect x="499.30" y="790.02" width="1.37" height="1.37" fill="#444444"/></g><circle cx="519.9" cy="796.6" r="6.5" fill="#0b0b0b" stroke="#ff5c9a" stroke-width="1.3"/><text x="519.9133333333333" y="799.98" font-size="9" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
 <text x="534.3333333333333" y="775" font-size="12.5" fill="#ffffff" font-weight="700" text-anchor="start">Hand-Crafted</text>
 <rect x="644" y="762" width="45" height="17" rx="8.5" fill="#ff5c9a" fill-opacity="0.11" stroke="#ff5c9a" stroke-opacity="0.5"/><text x="666.5" y="774" font-size="9.5" fill="#ff5c9a" font-weight="700" text-anchor="middle">3 / 6</text>
-<rect x="534.3333333333333" y="784" width="154.66666666666674" height="5" rx="2.5" fill="#2a2a2a"/><rect x="534.3333333333333" y="784" width="66.84693333333337" height="5" rx="2.5" fill="#ff5c9a"/>
+<rect x="534.3333333333333" y="784" width="154.66666666666674" height="5" rx="2.5" fill="#2a2a2a"/><rect x="534.3333333333333" y="784" width="66.90508800000003" height="5" rx="2.5" fill="#ff5c9a"/>
 <text x="534.3333333333333" y="804" font-size="10.5" fill="#9a9a9a" font-weight="400" text-anchor="start">108k / 250k lines</text><text x="689" y="804" font-size="10.5" fill="#9a9a9a" font-weight="400" text-anchor="end">43%</text>
 <rect x="17" y="821" width="224.66666666666666" height="62" rx="13" fill="#161616" stroke="#8b949e" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle cx="46" cy="852" r="21" fill="none" stroke="#6b8cff" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="1.5 3"/><circle cx="46" cy="852" r="17" fill="none" stroke="#2a2a2a" stroke-width="2"/><circle cx="46" cy="852" r="17" fill="none" stroke="#6b8cff" stroke-width="2" stroke-linecap="round" stroke-dasharray="78.6 106.8" stroke-dashoffset="0.0" transform="rotate(-90 46 852)"/><circle cx="29.1" cy="853.5" r="6" fill="#6b8cff" fill-opacity="0.18"/><circle cx="29.1" cy="853.5" r="3.2" fill="#6b8cff"/>
@@ -151,44 +151,44 @@
 <rect x="73" y="852" width="154.66666666666666" height="5" rx="2.5" fill="#2a2a2a"/><rect x="73" y="852" width="113.80351851851852" height="5" rx="2.5" fill="#6b8cff"/>
 <text x="73" y="872" font-size="10.5" fill="#9a9a9a" font-weight="400" text-anchor="start">6h / 8h session</text><text x="227.66666666666666" y="872" font-size="10.5" fill="#9a9a9a" font-weight="400" text-anchor="end">73%</text>
 <rect x="247.66666666666666" y="821" width="224.66666666666666" height="62" rx="13" fill="#19211a" stroke="#3fb950" stroke-opacity="1" stroke-width="1.3"/><path d="M253.66666666666666 827h5v1.4h-5zM253.66666666666666 827v5h1.4v-5zM466.3333333333333 827h-5v1.4h5zM466.3333333333333 827v5h-1.4v-5zM253.66666666666666 877h5v-1.4h-5zM253.66666666666666 877v-5h1.4v5zM466.3333333333333 877h-5v-1.4h5zM466.3333333333333 877v-5h-1.4v5z" fill="#3fb950" fill-opacity="0.85"/>
-<circle cx="276.66666666666663" cy="852" r="21" fill="none" stroke="#ff5c9a" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="1.5 3"/><circle cx="276.66666666666663" cy="852" r="17" fill="none" stroke="#2a2a2a" stroke-width="2"/><circle cx="276.66666666666663" cy="852" r="17" fill="none" stroke="#ff5c9a" stroke-width="2" stroke-linecap="round" stroke-dasharray="84.6 106.8" stroke-dashoffset="0.0" transform="rotate(-90 276.66666666666663 852)"/><circle cx="260.3" cy="847.5" r="6" fill="#ff5c9a" fill-opacity="0.18"/><circle cx="260.3" cy="847.5" r="3.2" fill="#ff5c9a"/>
+<circle cx="276.66666666666663" cy="852" r="21" fill="none" stroke="#ff5c9a" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="1.5 3"/><circle cx="276.66666666666663" cy="852" r="17" fill="none" stroke="#2a2a2a" stroke-width="2"/><circle cx="276.66666666666663" cy="852" r="17" fill="none" stroke="#ff5c9a" stroke-width="2" stroke-linecap="round" stroke-dasharray="84.8 106.8" stroke-dashoffset="0.0" transform="rotate(-90 276.66666666666663 852)"/><circle cx="260.3" cy="847.4" r="6" fill="#ff5c9a" fill-opacity="0.18"/><circle cx="260.3" cy="847.4" r="3.2" fill="#ff5c9a"/>
 <g shape-rendering="crispEdges"><rect x="279.34" y="845.31" width="1.37" height="1.37" fill="#34f5a0"/><rect x="279.34" y="846.64" width="2.71" height="1.37" fill="#34f5a0"/><rect x="268.63" y="847.98" width="16.09" height="1.37" fill="#34f5a0"/><rect x="279.34" y="849.32" width="2.71" height="1.37" fill="#34f5a0"/><rect x="279.34" y="850.66" width="1.37" height="1.37" fill="#34f5a0"/><rect x="272.65" y="852.00" width="1.37" height="1.37" fill="#38bdf8"/><rect x="271.31" y="853.34" width="2.71" height="1.37" fill="#38bdf8"/><rect x="268.63" y="854.68" width="16.09" height="1.37" fill="#38bdf8"/><rect x="271.31" y="856.02" width="2.71" height="1.37" fill="#38bdf8"/><rect x="272.65" y="857.36" width="1.37" height="1.37" fill="#38bdf8"/></g><circle cx="289.2" cy="864.6" r="6.5" fill="#0b0b0b" stroke="#ff5c9a" stroke-width="1.3"/><text x="289.2466666666666" y="867.98" font-size="9" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
 <text x="303.66666666666663" y="843" font-size="12.5" fill="#ffffff" font-weight="700" text-anchor="start">Refactorer</text>
 <rect x="413.3333333333333" y="830" width="45" height="17" rx="8.5" fill="#ff5c9a" fill-opacity="0.11" stroke="#ff5c9a" stroke-opacity="0.5"/><text x="435.8333333333333" y="842" font-size="9.5" fill="#ff5c9a" font-weight="700" text-anchor="middle">3 / 7</text>
-<rect x="303.66666666666663" y="852" width="154.66666666666669" height="5" rx="2.5" fill="#2a2a2a"/><rect x="303.66666666666663" y="852" width="122.57024000000001" height="5" rx="2.5" fill="#ff5c9a"/>
+<rect x="303.66666666666663" y="852" width="154.66666666666669" height="5" rx="2.5" fill="#2a2a2a"/><rect x="303.66666666666663" y="852" width="122.77130666666669" height="5" rx="2.5" fill="#ff5c9a"/>
 <text x="303.66666666666663" y="872" font-size="10.5" fill="#9a9a9a" font-weight="400" text-anchor="start">40k / 50k lines</text><text x="458.3333333333333" y="872" font-size="10.5" fill="#9a9a9a" font-weight="400" text-anchor="end">79%</text>
 <rect x="476.8333333333333" y="819.5" width="227.66666666666666" height="65" rx="14.5" fill="none" stroke="#58a6ff" stroke-opacity="0.22" stroke-width="3"/><rect x="478.3333333333333" y="821" width="224.66666666666666" height="62" rx="13" fill="#1b2026" stroke="#58a6ff" stroke-opacity="1" stroke-width="1.3"/><rect x="482.3333333333333" y="825" width="216.66666666666666" height="54" rx="9.5" fill="none" stroke="#58a6ff" stroke-opacity="0.38"/>
-<circle cx="507.3333333333333" cy="852" r="21" fill="none" stroke="#34f5a0" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="1.5 3"/><circle cx="507.3333333333333" cy="852" r="17" fill="none" stroke="#2a2a2a" stroke-width="2"/><circle cx="507.3333333333333" cy="852" r="17" fill="none" stroke="#34f5a0" stroke-width="2" stroke-linecap="round" stroke-dasharray="88.7 106.8" stroke-dashoffset="0.0" transform="rotate(-90 507.3333333333333 852)"/><circle cx="492.4" cy="843.8" r="6" fill="#34f5a0" fill-opacity="0.18"/><circle cx="492.4" cy="843.8" r="3.2" fill="#34f5a0"/>
+<circle cx="507.3333333333333" cy="852" r="21" fill="none" stroke="#34f5a0" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="1.5 3"/><circle cx="507.3333333333333" cy="852" r="17" fill="none" stroke="#2a2a2a" stroke-width="2"/><circle cx="507.3333333333333" cy="852" r="17" fill="none" stroke="#34f5a0" stroke-width="2" stroke-linecap="round" stroke-dasharray="88.9 106.8" stroke-dashoffset="0.0" transform="rotate(-90 507.3333333333333 852)"/><circle cx="492.5" cy="843.6" r="6" fill="#34f5a0" fill-opacity="0.18"/><circle cx="492.5" cy="843.6" r="3.2" fill="#34f5a0"/>
 <g shape-rendering="crispEdges"><rect x="504.66" y="847.98" width="5.38" height="1.37" fill="#ff5c5c"/><rect x="503.32" y="849.32" width="1.37" height="1.37" fill="#ff5c5c"/><rect x="504.66" y="849.32" width="5.38" height="1.37" fill="#f6efe6"/><rect x="510.01" y="849.32" width="1.37" height="1.37" fill="#ff5c5c"/><rect x="499.30" y="850.66" width="2.71" height="1.37" fill="#9aa0a6"/><rect x="501.98" y="850.66" width="2.71" height="1.37" fill="#ff5c5c"/><rect x="504.66" y="850.66" width="5.38" height="1.37" fill="#f6efe6"/><rect x="510.01" y="850.66" width="2.71" height="1.37" fill="#ff5c5c"/><rect x="512.69" y="850.66" width="2.71" height="1.37" fill="#9aa0a6"/><rect x="499.30" y="852.00" width="2.71" height="1.37" fill="#9aa0a6"/><rect x="501.98" y="852.00" width="2.71" height="1.37" fill="#ff5c5c"/><rect x="504.66" y="852.00" width="5.38" height="1.37" fill="#f6efe6"/><rect x="510.01" y="852.00" width="2.71" height="1.37" fill="#ff5c5c"/><rect x="512.69" y="852.00" width="2.71" height="1.37" fill="#9aa0a6"/><rect x="503.32" y="853.34" width="1.37" height="1.37" fill="#ff5c5c"/><rect x="504.66" y="853.34" width="5.38" height="1.37" fill="#f6efe6"/><rect x="510.01" y="853.34" width="1.37" height="1.37" fill="#ff5c5c"/><rect x="504.66" y="854.68" width="5.38" height="1.37" fill="#ff5c5c"/></g><circle cx="519.9" cy="864.6" r="6.5" fill="#0b0b0b" stroke="#34f5a0" stroke-width="1.3"/><text x="519.9133333333333" y="867.98" font-size="9" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
 <text x="534.3333333333333" y="843" font-size="12.5" fill="#ffffff" font-weight="700" text-anchor="start">Committer</text>
 <rect x="644" y="830" width="45" height="17" rx="8.5" fill="#34f5a0" fill-opacity="0.11" stroke="#34f5a0" stroke-opacity="0.5"/><text x="666.5" y="842" font-size="9.5" fill="#34f5a0" font-weight="700" text-anchor="middle">3 / 6</text>
-<rect x="534.3333333333333" y="852" width="154.66666666666674" height="5" rx="2.5" fill="#2a2a2a"/><rect x="534.3333333333333" y="852" width="128.3733333333334" height="5" rx="2.5" fill="#34f5a0"/>
-<text x="534.3333333333333" y="872" font-size="10.5" fill="#9a9a9a" font-weight="400" text-anchor="start">830 / 1k commits</text><text x="689" y="872" font-size="10.5" fill="#9a9a9a" font-weight="400" text-anchor="end">83%</text>
+<rect x="534.3333333333333" y="852" width="154.66666666666674" height="5" rx="2.5" fill="#2a2a2a"/><rect x="534.3333333333333" y="852" width="128.68266666666673" height="5" rx="2.5" fill="#34f5a0"/>
+<text x="534.3333333333333" y="872" font-size="10.5" fill="#9a9a9a" font-weight="400" text-anchor="start">832 / 1k commits</text><text x="689" y="872" font-size="10.5" fill="#9a9a9a" font-weight="400" text-anchor="end">83%</text>
 <rect x="214" y="897" width="292" height="26" rx="13" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.6"/>
 <text x="360" y="914.5" font-size="11.5" fill="#38bdf8" font-weight="700" text-anchor="middle">See all 35 achievements on the website  →</text>
 <rect x="1" y="955" width="211.8" height="214" rx="16" fill="#121212" stroke="#262626"/>
 <text x="23" y="985" font-size="11" fill="#34f5a0" font-weight="700" text-anchor="start" letter-spacing="1.1">CONTRIBUTIONS</text>
 <circle cx="27" cy="1013" r="4.5" fill="#34f5a0"/>
 <text x="38" y="1017" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">Commits</text>
-<text x="190.8" y="1017" font-size="12.5" fill="#ffffff" font-weight="700" text-anchor="end">830 · 71%</text>
-<rect x="23" y="1026" width="167.8" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1026" width="118.73316283034954" height="6" rx="3" fill="#34f5a0"/>
+<text x="190.8" y="1017" font-size="12.5" fill="#ffffff" font-weight="700" text-anchor="end">832 · 71%</text>
+<rect x="23" y="1026" width="167.8" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1026" width="118.81668085106384" height="6" rx="3" fill="#34f5a0"/>
 <circle cx="27" cy="1046" r="4.5" fill="#38bdf8"/>
 <text x="38" y="1050" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">Pull requests</text>
 <text x="190.8" y="1050" font-size="12.5" fill="#ffffff" font-weight="700" text-anchor="end">127 · 11%</text>
-<rect x="23" y="1059" width="167.8" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1059" width="18.167604433077578" height="6" rx="3" fill="#38bdf8"/>
+<rect x="23" y="1059" width="167.8" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1059" width="18.13668085106383" height="6" rx="3" fill="#38bdf8"/>
 <circle cx="27" cy="1079" r="4.5" fill="#ff5c9a"/>
 <text x="38" y="1083" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">Issues</text>
 <text x="190.8" y="1083" font-size="12.5" fill="#ffffff" font-weight="700" text-anchor="end">159 · 14%</text>
-<rect x="23" y="1092" width="167.8" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1092" width="22.74526854219949" height="6" rx="3" fill="#ff5c9a"/>
+<rect x="23" y="1092" width="167.8" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1092" width="22.706553191489366" height="6" rx="3" fill="#ff5c9a"/>
 <circle cx="27" cy="1112" r="4.5" fill="#b794ff"/>
 <text x="38" y="1116" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">Code review</text>
 <text x="190.8" y="1116" font-size="12.5" fill="#ffffff" font-weight="700" text-anchor="end">57 · 5%</text>
-<rect x="23" y="1125" width="167.8" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1125" width="8.153964194373401" height="6" rx="3" fill="#b794ff"/>
+<rect x="23" y="1125" width="167.8" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1125" width="8.14008510638298" height="6" rx="3" fill="#b794ff"/>
 <line x1="23" y1="1140" x2="190.8" y2="1140" stroke="#262626"/>
 <text x="23" y="1159" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">Comments written</text>
 <text x="190.8" y="1159" font-size="12.5" fill="#ffffff" font-weight="700" text-anchor="end">209</text>
 <rect x="224.8" y="955" width="494.2" height="214" rx="16" fill="#121212" stroke="#262626"/>
-<text x="246.8" y="985" font-size="11" fill="#b794ff" font-weight="700" text-anchor="start" letter-spacing="1.1">654 CONTRIBUTIONS IN THE LAST YEAR</text>
+<text x="246.8" y="985" font-size="11" fill="#b794ff" font-weight="700" text-anchor="start" letter-spacing="1.1">655 CONTRIBUTIONS IN THE LAST YEAR</text>
 <text x="600" y="985" font-size="10.5" fill="#9a9a9a" font-weight="400" text-anchor="end">Less</text>
 <rect x="608" y="976" width="9" height="9" rx="2" fill="#1f2523"/>
 <rect x="619" y="976" width="9" height="9" rx="2" fill="#0e4f35"/>
@@ -563,7 +563,7 @@
 <rect x="688.5" y="1005.0" width="6.5" height="6.5" rx="1.8" fill="#0e4f35"/>
 <rect x="688.5" y="1013.5" width="6.5" height="6.5" rx="1.8" fill="#12804f"/>
 <rect x="688.5" y="1022.0" width="6.5" height="6.5" rx="1.8" fill="#0e4f35"/>
-<text x="272.3" y="1078.4603773584906" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="start">Jan</text><text x="272.3" y="1091.4603773584906" font-size="9.5" fill="#ffffff" font-weight="600" text-anchor="start">0</text><text x="306.3" y="1078.4603773584906" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="start">Feb</text><text x="306.3" y="1091.4603773584906" font-size="9.5" fill="#ffffff" font-weight="600" text-anchor="start">9</text><text x="340.2" y="1078.4603773584906" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="start">Mar</text><text x="340.2" y="1091.4603773584906" font-size="9.5" fill="#ffffff" font-weight="600" text-anchor="start">15</text><text x="382.7" y="1078.4603773584906" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="start">Apr</text><text x="382.7" y="1091.4603773584906" font-size="9.5" fill="#ffffff" font-weight="600" text-anchor="start">8</text><text x="416.7" y="1078.4603773584906" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="start">May</text><text x="416.7" y="1091.4603773584906" font-size="9.5" fill="#ffffff" font-weight="600" text-anchor="start">12</text><text x="459.2" y="1078.4603773584906" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="start">Jun</text><text x="459.2" y="1091.4603773584906" font-size="9.5" fill="#ffffff" font-weight="600" text-anchor="start">6</text><text x="493.1" y="1078.4603773584906" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="start">Jul</text><text x="493.1" y="1091.4603773584906" font-size="9.5" fill="#ffffff" font-weight="600" text-anchor="start">6</text><text x="527.1" y="1078.4603773584906" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="start">Aug</text><text x="527.1" y="1091.4603773584906" font-size="9.5" fill="#ffffff" font-weight="600" text-anchor="start">10</text><text x="569.6" y="1078.4603773584906" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="start">Sep</text><text x="569.6" y="1091.4603773584906" font-size="9.5" fill="#ffffff" font-weight="600" text-anchor="start">4</text><text x="603.6" y="1078.4603773584906" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="start">Oct</text><text x="603.6" y="1091.4603773584906" font-size="9.5" fill="#ffffff" font-weight="600" text-anchor="start">230</text><text x="637.5" y="1078.4603773584906" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="start">Nov</text><text x="637.5" y="1091.4603773584906" font-size="9.5" fill="#ffffff" font-weight="600" text-anchor="start">200</text><text x="680.0" y="1078.4603773584906" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="start">Dec</text><text x="680.0" y="1091.4603773584906" font-size="9.5" fill="#ffffff" font-weight="600" text-anchor="start">110</text>
+<text x="272.3" y="1078.4603773584906" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="start">Jan</text><text x="272.3" y="1091.4603773584906" font-size="9.5" fill="#ffffff" font-weight="600" text-anchor="start">0</text><text x="306.3" y="1078.4603773584906" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="start">Feb</text><text x="306.3" y="1091.4603773584906" font-size="9.5" fill="#ffffff" font-weight="600" text-anchor="start">9</text><text x="340.2" y="1078.4603773584906" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="start">Mar</text><text x="340.2" y="1091.4603773584906" font-size="9.5" fill="#ffffff" font-weight="600" text-anchor="start">15</text><text x="382.7" y="1078.4603773584906" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="start">Apr</text><text x="382.7" y="1091.4603773584906" font-size="9.5" fill="#ffffff" font-weight="600" text-anchor="start">8</text><text x="416.7" y="1078.4603773584906" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="start">May</text><text x="416.7" y="1091.4603773584906" font-size="9.5" fill="#ffffff" font-weight="600" text-anchor="start">12</text><text x="459.2" y="1078.4603773584906" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="start">Jun</text><text x="459.2" y="1091.4603773584906" font-size="9.5" fill="#ffffff" font-weight="600" text-anchor="start">6</text><text x="493.1" y="1078.4603773584906" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="start">Jul</text><text x="493.1" y="1091.4603773584906" font-size="9.5" fill="#ffffff" font-weight="600" text-anchor="start">6</text><text x="527.1" y="1078.4603773584906" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="start">Aug</text><text x="527.1" y="1091.4603773584906" font-size="9.5" fill="#ffffff" font-weight="600" text-anchor="start">10</text><text x="569.6" y="1078.4603773584906" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="start">Sep</text><text x="569.6" y="1091.4603773584906" font-size="9.5" fill="#ffffff" font-weight="600" text-anchor="start">4</text><text x="603.6" y="1078.4603773584906" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="start">Oct</text><text x="603.6" y="1091.4603773584906" font-size="9.5" fill="#ffffff" font-weight="600" text-anchor="start">230</text><text x="637.5" y="1078.4603773584906" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="start">Nov</text><text x="637.5" y="1091.4603773584906" font-size="9.5" fill="#ffffff" font-weight="600" text-anchor="start">200</text><text x="680.0" y="1078.4603773584906" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="start">Dec</text><text x="680.0" y="1091.4603773584906" font-size="9.5" fill="#ffffff" font-weight="600" text-anchor="start">111</text>
 <line x1="246.8" x2="697" y1="1105" y2="1105" stroke="#262626"/>
 <text x="246.8" y="1135" text-anchor="start"><tspan font-size="22" font-weight="700" fill="#fbbf24">10</tspan><tspan font-size="12" font-weight="400" fill="#9a9a9a"> days</tspan></text>
 <text x="246.8" y="1153" font-size="9.5" fill="#6a6a6a" font-weight="700" text-anchor="start" letter-spacing="1">CURRENT STREAK</text>
@@ -631,53 +631,53 @@
 <rect x="645.8" y="1259.0" width="21.1" height="118.0" rx="3" fill="#38bdf8"/>
 <text x="656.3" y="1253.0" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">5.9h</text>
 <text x="656.3" y="1393" font-size="10.5" fill="#6a6a6a" font-weight="400" text-anchor="middle">14</text>
-<rect x="672.9" y="1324.7" width="21.1" height="52.3" rx="3" fill="#2f3340"/>
-<text x="683.4" y="1318.7" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="middle">2.6h</text>
+<rect x="672.9" y="1315.8" width="21.1" height="61.2" rx="3" fill="#2f3340"/>
+<text x="683.4" y="1309.8" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="middle">3.0h</text>
 <text x="683.4" y="1393" font-size="10.5" fill="#6a6a6a" font-weight="400" text-anchor="middle">15</text>
 <rect x="1" y="1429" width="353" height="228" rx="16" fill="#121212" stroke="#262626"/>
 <text x="23" y="1459" font-size="11" fill="#fbbf24" font-weight="700" text-anchor="start" letter-spacing="1.1">TIME BY LANGUAGE</text>
 <text x="23" y="1499" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">Dart</text>
 <rect x="23" y="1504" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1504" width="309" height="6" rx="3" fill="#fbbf24"/>
-<text x="332" y="1499" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">91h 23m · 39%</text>
+<text x="332" y="1499" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">92h 07m · 39%</text>
 <text x="23" y="1533" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">C#</text>
-<rect x="23" y="1538" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1538" width="244.96827698143488" height="6" rx="3" fill="#fbbf24"/>
+<rect x="23" y="1538" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1538" width="243.01604718269726" height="6" rx="3" fill="#fbbf24"/>
 <text x="332" y="1533" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">72h 27m · 31%</text>
 <text x="23" y="1567" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">Python</text>
-<rect x="23" y="1572" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1572" width="122.71752927016085" height="6" rx="3" fill="#fbbf24"/>
-<text x="332" y="1567" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">36h 18m · 16%</text>
+<rect x="23" y="1572" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1572" width="121.73955440573863" height="6" rx="3" fill="#fbbf24"/>
+<text x="332" y="1567" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">36h 18m · 15%</text>
 <text x="23" y="1601" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">Other</text>
-<rect x="23" y="1606" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1606" width="61.14087062771273" height="6" rx="3" fill="#fbbf24"/>
-<text x="332" y="1601" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">18h 05m · 8%</text>
+<rect x="23" y="1606" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1606" width="59.67532044613701" height="6" rx="3" fill="#fbbf24"/>
+<text x="332" y="1601" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">17h 47m · 8%</text>
 <text x="23" y="1635" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">JavaScript</text>
-<rect x="23" y="1640" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1640" width="53.27790239632345" height="6" rx="3" fill="#fbbf24"/>
+<rect x="23" y="1640" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1640" width="52.85331391509647" height="6" rx="3" fill="#fbbf24"/>
 <text x="332" y="1635" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">15h 45m · 7%</text>
 <rect x="366" y="1429" width="353" height="228" rx="16" fill="#121212" stroke="#262626"/>
 <text x="388" y="1459" font-size="11" fill="#b794ff" font-weight="700" text-anchor="start" letter-spacing="1.1">TIME BY EDITOR</text>
 <text x="388" y="1499" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">Claude Code</text>
 <rect x="388" y="1504" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="388" y="1504" width="309" height="6" rx="3" fill="#b794ff"/>
-<text x="697" y="1499" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">184h 31m · 67%</text>
+<text x="697" y="1499" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">184h 52m · 67%</text>
 <text x="388" y="1533" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">Android Studio</text>
-<rect x="388" y="1538" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="388" y="1538" width="98.9955875777744" height="6" rx="3" fill="#b794ff"/>
-<text x="697" y="1533" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">59h 07m · 21%</text>
+<rect x="388" y="1538" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="388" y="1538" width="98.96507832996252" height="6" rx="3" fill="#b794ff"/>
+<text x="697" y="1533" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">59h 12m · 21%</text>
 <text x="388" y="1567" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">Rider</text>
-<rect x="388" y="1572" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="388" y="1572" width="53.117348451888645" height="6" rx="3" fill="#b794ff"/>
+<rect x="388" y="1572" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="388" y="1572" width="53.01702283033667" height="6" rx="3" fill="#b794ff"/>
 <text x="697" y="1567" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">31h 43m · 11%</text>
 <text x="388" y="1601" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">IntelliJ IDEA</text>
 <rect x="388" y="1606" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="388" y="1606" width="6" height="6" rx="3" fill="#b794ff"/>
 <text x="697" y="1601" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">1h 36m · 1%</text>
 <rect x="1" y="1669" width="225.92" height="252" rx="16" fill="#121212" stroke="#262626"/>
 <text x="23" y="1699" font-size="11" fill="#b794ff" font-weight="700" text-anchor="start" letter-spacing="1.1">TOKENS · ALL-TIME</text>
-<text x="23" y="1761" font-size="40" fill="#ffffff" font-weight="800" text-anchor="start">4.82B</text>
-<text x="23" y="1783" font-size="11.5" fill="#6a6a6a" font-weight="400" text-anchor="start">since 11 Jul 2026 · 16.420 replies</text>
+<text x="23" y="1761" font-size="40" fill="#ffffff" font-weight="800" text-anchor="start">4.83B</text>
+<text x="23" y="1783" font-size="11.5" fill="#6a6a6a" font-weight="400" text-anchor="start">since 11 Jul 2026 · 16.453 replies</text>
 <line x1="23" x2="204.92" y1="1799" y2="1799" stroke="#262626"/>
 <text x="23" y="1823" font-size="12" fill="#9a9a9a" font-weight="400" text-anchor="start">Output</text>
 <text x="204.92" y="1823" font-size="13" fill="#ffffff" font-weight="700" text-anchor="end">25.3M</text>
 <text x="23" y="1844" font-size="12" fill="#9a9a9a" font-weight="400" text-anchor="start">Input + cache write</text>
-<text x="204.92" y="1844" font-size="13" fill="#ffffff" font-weight="700" text-anchor="end">90.0M</text>
+<text x="204.92" y="1844" font-size="13" fill="#ffffff" font-weight="700" text-anchor="end">90.1M</text>
 <text x="23" y="1865" font-size="12" fill="#9a9a9a" font-weight="400" text-anchor="start">Cache read</text>
-<text x="204.92" y="1865" font-size="13" fill="#ffffff" font-weight="700" text-anchor="end">4.70B</text>
+<text x="204.92" y="1865" font-size="13" fill="#ffffff" font-weight="700" text-anchor="end">4.71B</text>
 <text x="23" y="1892" font-size="12" fill="#9a9a9a" font-weight="400" text-anchor="start">Avg per reply</text>
-<text x="204.92" y="1892" font-size="13" fill="#ffffff" font-weight="700" text-anchor="end">293.5k</text>
+<text x="204.92" y="1892" font-size="13" fill="#ffffff" font-weight="700" text-anchor="end">293.4k</text>
 <text x="23" y="1913" font-size="12" fill="#9a9a9a" font-weight="400" text-anchor="start">Avg output / reply</text>
 <text x="204.92" y="1913" font-size="13" fill="#ffffff" font-weight="700" text-anchor="end">1.5k</text>
 <rect x="238.92" y="1669" width="480.08" height="252" rx="16" fill="#121212" stroke="#262626"/>
@@ -721,8 +721,8 @@
 <rect x="638.1" y="1819.3" width="24.3" height="55.7" rx="3" fill="#2f3340"/>
 <text x="650.3" y="1813.3" font-size="9.5" fill="#9a9a9a" font-weight="400" text-anchor="middle">59.2M</text>
 <text x="650.3" y="1891" font-size="10.5" fill="#6a6a6a" font-weight="400" text-anchor="middle">14</text>
-<rect x="669.3" y="1863.7" width="24.3" height="11.3" rx="3" fill="#2f3340"/>
-<text x="681.4" y="1857.7" font-size="9.5" fill="#9a9a9a" font-weight="400" text-anchor="middle">12.0M</text>
+<rect x="669.3" y="1855.0" width="24.3" height="20.0" rx="3" fill="#2f3340"/>
+<text x="681.4" y="1849.0" font-size="9.5" fill="#9a9a9a" font-weight="400" text-anchor="middle">21.3M</text>
 <text x="681.4" y="1891" font-size="10.5" fill="#6a6a6a" font-weight="400" text-anchor="middle">15</text>
 <rect x="1" y="1933" width="197.78" height="108" rx="16" fill="#121212" stroke="#262626"/>
 <text x="23" y="1963" font-size="11" fill="#38bdf8" font-weight="700" text-anchor="start" letter-spacing="1.1">PULL REQUESTS</text>
@@ -757,8 +757,8 @@
 <rect x="141" y="2260" width="516" height="8" rx="4" fill="#2a2a2a"/><rect x="141" y="2260" width="430" height="8" rx="4" fill="#38bdf8"/>
 <text x="697" y="2267" font-size="12" fill="#ffffff" font-weight="600" text-anchor="end">155</text>
 <text x="23" y="2291" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">nkunze2306</text>
-<rect x="141" y="2284" width="516" height="8" rx="4" fill="#2a2a2a"/><rect x="141" y="2284" width="424.45161290322585" height="8" rx="4" fill="#38bdf8"/>
-<text x="697" y="2291" font-size="12" fill="#ffffff" font-weight="600" text-anchor="end">153</text>
+<rect x="141" y="2284" width="516" height="8" rx="4" fill="#2a2a2a"/><rect x="141" y="2284" width="427.2258064516129" height="8" rx="4" fill="#38bdf8"/>
+<text x="697" y="2291" font-size="12" fill="#ffffff" font-weight="600" text-anchor="end">154</text>
 <text x="23" y="2315" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">private repo 3</text>
 <rect x="141" y="2308" width="516" height="8" rx="4" fill="#2a2a2a"/><rect x="141" y="2308" width="221.93548387096774" height="8" rx="4" fill="#38bdf8"/>
 <text x="697" y="2315" font-size="12" fill="#ffffff" font-weight="600" text-anchor="end">80</text>
@@ -807,17 +807,17 @@
 <rect x="593.1" y="2445.9" width="39.3" height="42.6" rx="3" fill="#b794ff"/>
 <text x="612.7" y="2438.8700440528632" font-size="11.5" fill="#ffffff" font-weight="700" text-anchor="middle">200</text>
 <text x="612.7" y="2557" font-size="11" fill="#6a6a6a" font-weight="400" text-anchor="middle">Nov</text>
-<rect x="649.3" y="2507.8" width="39.3" height="31.2" rx="3" fill="#34f5a0"/>
-<rect x="649.3" y="2488.0" width="39.3" height="18.3" rx="3" fill="#b794ff"/>
-<text x="668.9" y="2481.019823788546" font-size="11.5" fill="#ffffff" font-weight="700" text-anchor="middle">108</text>
+<rect x="649.3" y="2506.9" width="39.3" height="32.1" rx="3" fill="#34f5a0"/>
+<rect x="649.3" y="2487.1" width="39.3" height="18.3" rx="3" fill="#b794ff"/>
+<text x="668.9" y="2480.1035242290745" font-size="11.5" fill="#ffffff" font-weight="700" text-anchor="middle">110</text>
 <text x="668.9" y="2557" font-size="11" fill="#6a6a6a" font-weight="400" text-anchor="middle">Dec</text>
 <rect x="1" y="2593" width="268.28" height="186" rx="16" fill="#121212" stroke="#262626"/>
 <text x="23" y="2623" font-size="11" fill="#fbbf24" font-weight="700" text-anchor="start" letter-spacing="1.1">BY WEEKDAY</text><text x="247.27999999999997" y="2623" font-size="12" fill="#9a9a9a" font-weight="400" text-anchor="end">Peak: Mon</text>
 <rect x="26.5" y="2659.0" width="25.0" height="84.0" rx="3" fill="#34f5a0"/>
 <text x="39.0" y="2653.0" font-size="10.5" fill="#ffffff" font-weight="700" text-anchor="middle">162</text>
 <text x="39.0" y="2759" font-size="10.5" fill="#6a6a6a" font-weight="400" text-anchor="middle">Mon</text>
-<rect x="58.6" y="2661.6" width="25.0" height="81.4" rx="3" fill="#2f3340"/>
-<text x="71.1" y="2655.6" font-size="10.5" fill="#9a9a9a" font-weight="400" text-anchor="middle">157</text>
+<rect x="58.6" y="2660.6" width="25.0" height="82.4" rx="3" fill="#2f3340"/>
+<text x="71.1" y="2654.6" font-size="10.5" fill="#9a9a9a" font-weight="400" text-anchor="middle">159</text>
 <text x="71.1" y="2759" font-size="10.5" fill="#6a6a6a" font-weight="400" text-anchor="middle">Tue</text>
 <rect x="90.6" y="2678.2" width="25.0" height="64.8" rx="3" fill="#2f3340"/>
 <text x="103.1" y="2672.2" font-size="10.5" fill="#9a9a9a" font-weight="400" text-anchor="middle">125</text>
@@ -862,8 +862,8 @@
 <text x="475.5" y="2694.0" font-size="8.5" fill="#9a9a9a" font-weight="400" text-anchor="middle">45</text>
 <rect x="485.4" y="2710.5" width="13.1" height="32.5" rx="3" fill="#2f3340"/>
 <text x="491.9" y="2704.5" font-size="8.5" fill="#9a9a9a" font-weight="400" text-anchor="middle">34</text>
-<rect x="501.8" y="2664.7" width="13.1" height="78.3" rx="3" fill="#2f3340"/>
-<text x="508.3" y="2658.7" font-size="8.5" fill="#9a9a9a" font-weight="400" text-anchor="middle">82</text>
+<rect x="501.8" y="2662.8" width="13.1" height="80.2" rx="3" fill="#2f3340"/>
+<text x="508.3" y="2656.8" font-size="8.5" fill="#9a9a9a" font-weight="400" text-anchor="middle">84</text>
 <text x="508.3" y="2759" font-size="10.5" fill="#6a6a6a" font-weight="400" text-anchor="middle">12</text>
 <rect x="518.2" y="2680.0" width="13.1" height="63.0" rx="3" fill="#2f3340"/>
 <text x="524.7" y="2674.0" font-size="8.5" fill="#9a9a9a" font-weight="400" text-anchor="middle">66</text>
