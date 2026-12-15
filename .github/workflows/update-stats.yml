@@ -3,7 +3,13 @@ name: Update stats
 on:
   schedule:
     - cron: '0 * * * *' # hourly
+    - cron: '17 3 * * *' # daily full recount (04:17 German winter time): ignores the cache, fails when anything cannot be read
   workflow_dispatch: # manual button
+    inputs:
+      full-recount:
+        description: 'Full recount (ignore the cache, fail when something cannot be read)'
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: [theme.json, intro.json, road.json, road-state.json, .github/workflows/update-stats.yml]
@@ -39,6 +45,8 @@ jobs:
           dashboard-auth-client-id: Ov23linavHFDgDCCIX6E
           dashboard-auth-worker: https://stats-login.nkunze923.workers.dev
           dashboard-visits: 'true'
+          # daily schedule or the manual checkbox: full recount, a red run if anything could not be read (the hourly runs stay tolerant)
+          full-recount: ${{ github.event.schedule == '17 3 * * *' || github.event.inputs.full-recount == 'true' }}
       - name: Commit and push once
         # Two commits (images first, then the README pinned to them) but ONE push: every push starts a Pages build and the next push cancels
         # the running one, which showed up as a red or grey run every hour. GitHub caches README images (raw CDN and image proxy) and ignores
