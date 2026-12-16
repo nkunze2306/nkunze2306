@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:21:48.720Z",
+ "updated": "2026-12-16T00:40:56.515Z",
  "login": "nkunze2306",
  "unlocked": 57,
  "total": 134,
@@ -16,34 +16,34 @@
  "metrics": {
   "followers": 2,
   "issuesClosed": 19,
-  "prsMerged": 115,
+  "prsMerged": 117,
   "ownRepos": 4,
   "stars": 2,
   "forks": 0,
   "maxRepoStars": 2,
   "foreignRepos": 12,
-  "commits": 833,
-  "nightCommits": 60,
+  "commits": 839,
+  "nightCommits": 66,
   "earlyCommits": 1,
   "weekendCommits": 120,
-  "aiCommits": 262,
-  "linesAdded": 172988,
-  "linesDeleted": 39689,
-  "handLines": 108145,
+  "aiCommits": 265,
+  "linesAdded": 176543,
+  "linesDeleted": 39804,
+  "handLines": 111330,
   "unicornCommits": 0,
   "christmasCommits": 0,
   "newYearCommits": 0,
   "languages": 22,
-  "topLanguageLines": 79960,
+  "topLanguageLines": 81604,
   "maxCommitsPerDay": 45,
-  "activeDays": 180,
+  "activeDays": 181,
   "longestStreak": 13,
   "reviews": 57,
-  "foreignMergedPRs": 93,
-  "monsterPRs": 18,
+  "foreignMergedPRs": 95,
+  "monsterPRs": 19,
   "cleanSweeps": 8,
   "quickdraws": 83,
-  "wakaHours": 253.50944444444445,
+  "wakaHours": 256.0366666666667,
   "marathonHours": 5.886388888888889,
   "consistentDays": 12
  },
@@ -79,7 +79,7 @@
    "unit": "commits",
    "format": null,
    "description": "Total commits you authored",
-   "value": 833,
+   "value": 839,
    "tiers": [
     10,
     100,
@@ -91,7 +91,7 @@
    "level": 3,
    "next": 1000,
    "maxed": false,
-   "progress": 0.833
+   "progress": 0.839
   },
   {
    "id": "streak-keeper",
@@ -171,7 +171,7 @@
    "unit": "active days",
    "format": null,
    "description": "Days with at least one contribution",
-   "value": 180,
+   "value": 181,
    "tiers": [
     25,
     100,
@@ -182,7 +182,7 @@
    "level": 2,
    "next": 250,
    "maxed": false,
-   "progress": 0.72
+   "progress": 0.724
   },
   {
    "id": "night-owl",
@@ -214,7 +214,7 @@
    "unit": "night commits",
    "format": null,
    "description": "Commits between 0:00 and 5:00",
-   "value": 60,
+   "value": 66,
    "tiers": [
     50,
     250,
@@ -223,7 +223,7 @@
    "level": 1,
    "next": 250,
    "maxed": false,
-   "progress": 0.24
+   "progress": 0.264
   },
   {
    "id": "early-bird",
@@ -380,7 +380,7 @@
    "unit": "merged PRs",
    "format": null,
    "description": "Merged pull requests",
-   "value": 115,
+   "value": 117,
    "tiers": [
     1,
     10,
@@ -391,7 +391,7 @@
    "level": 3,
    "next": 200,
    "maxed": false,
-   "progress": 0.575
+   "progress": 0.585
   },
   {
    "id": "reviewer",
@@ -555,7 +555,7 @@
    "unit": "merged PRs",
    "format": null,
    "description": "Merged pull requests in repos you do not own",
-   "value": 93,
+   "value": 95,
    "tiers": [
     1,
     5,
@@ -565,7 +565,7 @@
    "level": 3,
    "next": 100,
    "maxed": false,
-   "progress": 0.93
+   "progress": 0.95
   },
   {
    "id": "quickdraw",
@@ -765,7 +765,7 @@
    "unit": "lines",
    "format": null,
    "description": "Lines of code you added",
-   "value": 172988,
+   "value": 176543,
    "tiers": [
     1000,
     10000,
@@ -779,7 +779,7 @@
    "level": 4,
    "next": 500000,
    "maxed": false,
-   "progress": 0.345976
+   "progress": 0.353086
   },
   {
    "id": "refactorer",
@@ -811,7 +811,7 @@
    "unit": "lines",
    "format": null,
    "description": "Lines of code you deleted",
-   "value": 39689,
+   "value": 39804,
    "tiers": [
     1000,
     5000,
@@ -824,7 +824,7 @@
    "level": 3,
    "next": 50000,
    "maxed": false,
-   "progress": 0.79378
+   "progress": 0.79608
   },
   {
    "id": "polyglot",
@@ -901,7 +901,7 @@
    "unit": "lines",
    "format": null,
    "description": "Estimated lines in your biggest language",
-   "value": 79960,
+   "value": 81604,
    "tiers": [
     10000,
     50000,
@@ -911,7 +911,7 @@
    "level": 2,
    "next": 100000,
    "maxed": false,
-   "progress": 0.7996
+   "progress": 0.81604
   },
   {
    "id": "repo-builder",
@@ -990,7 +990,7 @@
    "unit": "lines",
    "format": null,
    "description": "Lines you wrote yourself, without AI co-author",
-   "value": 108145,
+   "value": 111330,
    "tiers": [
     10000,
     50000,
@@ -1002,7 +1002,7 @@
    "level": 3,
    "next": 250000,
    "maxed": false,
-   "progress": 0.43258
+   "progress": 0.44532
   },
   {
    "id": "pair-programmer",
@@ -1036,7 +1036,7 @@
    "unit": "AI commits",
    "format": null,
    "description": "Commits with an AI co-author",
-   "value": 262,
+   "value": 265,
    "tiers": [
     10,
     50,
@@ -1046,7 +1046,7 @@
    "level": 3,
    "next": 1000,
    "maxed": false,
-   "progress": 0.262
+   "progress": 0.265
   },
   {
    "id": "coding-time",
@@ -1079,7 +1079,7 @@
    "unit": "tracked",
    "format": "hours",
    "description": "Coding time tracked by WakaTime",
-   "value": 253.50944444444445,
+   "value": 256.0366666666667,
    "tiers": [
     10,
     50,
@@ -1092,7 +1092,7 @@
    "level": 3,
    "next": 500,
    "maxed": false,
-   "progress": 0.5070188888888889
+   "progress": 0.5120733333333334
   },
   {
    "id": "marathon",
@@ -1337,7 +1337,7 @@
    "unit": "huge PRs",
    "format": null,
    "description": "A merged PR with more than 5,000 changed lines",
-   "value": 18,
+   "value": 19,
    "tiers": [
     1
    ],
