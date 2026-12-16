@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:18:49.330Z",
+ "updated": "2026-12-16T12:29:17.082Z",
  "login": "nkunze2306",
  "unlocked": 57,
  "total": 134,
@@ -22,28 +22,28 @@
   "forks": 0,
   "maxRepoStars": 2,
   "foreignRepos": 12,
-  "commits": 839,
+  "commits": 819,
   "nightCommits": 66,
   "earlyCommits": 1,
-  "weekendCommits": 120,
+  "weekendCommits": 114,
   "aiCommits": 265,
-  "linesAdded": 176543,
-  "linesDeleted": 39804,
-  "handLines": 111330,
+  "linesAdded": 165195,
+  "linesDeleted": 37805,
+  "handLines": 100045,
   "unicornCommits": 0,
   "christmasCommits": 0,
   "newYearCommits": 0,
   "languages": 22,
-  "topLanguageLines": 81604,
+  "topLanguageLines": 76358,
   "maxCommitsPerDay": 45,
-  "activeDays": 181,
+  "activeDays": 170,
   "longestStreak": 13,
   "reviews": 57,
   "foreignMergedPRs": 95,
   "monsterPRs": 19,
   "cleanSweeps": 8,
   "quickdraws": 83,
-  "wakaHours": 256.0386111111111,
+  "wakaHours": 256.7361111111111,
   "marathonHours": 5.886388888888889,
   "consistentDays": 12
  },
@@ -79,7 +79,7 @@
    "unit": "commits",
    "format": null,
    "description": "Total commits you authored",
-   "value": 839,
+   "value": 819,
    "tiers": [
     10,
     100,
@@ -91,7 +91,7 @@
    "level": 3,
    "next": 1000,
    "maxed": false,
-   "progress": 0.839
+   "progress": 0.819
   },
   {
    "id": "streak-keeper",
@@ -171,7 +171,7 @@
    "unit": "active days",
    "format": null,
    "description": "Days with at least one contribution",
-   "value": 181,
+   "value": 170,
    "tiers": [
     25,
     100,
@@ -182,7 +182,7 @@
    "level": 2,
    "next": 250,
    "maxed": false,
-   "progress": 0.724
+   "progress": 0.68
   },
   {
    "id": "night-owl",
@@ -296,7 +296,7 @@
    "unit": "weekend commits",
    "format": null,
    "description": "Commits on Saturdays and Sundays",
-   "value": 120,
+   "value": 114,
    "tiers": [
     25,
     100,
@@ -306,7 +306,7 @@
    "level": 2,
    "next": 300,
    "maxed": false,
-   "progress": 0.4
+   "progress": 0.38
   },
   {
    "id": "commit-storm",
@@ -765,7 +765,7 @@
    "unit": "lines",
    "format": null,
    "description": "Lines of code you added",
-   "value": 176543,
+   "value": 165195,
    "tiers": [
     1000,
     10000,
@@ -779,7 +779,7 @@
    "level": 4,
    "next": 500000,
    "maxed": false,
-   "progress": 0.353086
+   "progress": 0.33039
   },
   {
    "id": "refactorer",
@@ -811,7 +811,7 @@
    "unit": "lines",
    "format": null,
    "description": "Lines of code you deleted",
-   "value": 39804,
+   "value": 37805,
    "tiers": [
     1000,
     5000,
@@ -824,7 +824,7 @@
    "level": 3,
    "next": 50000,
    "maxed": false,
-   "progress": 0.79608
+   "progress": 0.7561
   },
   {
    "id": "polyglot",
@@ -901,7 +901,7 @@
    "unit": "lines",
    "format": null,
    "description": "Estimated lines in your biggest language",
-   "value": 81604,
+   "value": 76358,
    "tiers": [
     10000,
     50000,
@@ -911,7 +911,7 @@
    "level": 2,
    "next": 100000,
    "maxed": false,
-   "progress": 0.81604
+   "progress": 0.76358
   },
   {
    "id": "repo-builder",
@@ -990,7 +990,7 @@
    "unit": "lines",
    "format": null,
    "description": "Lines you wrote yourself, without AI co-author",
-   "value": 111330,
+   "value": 100045,
    "tiers": [
     10000,
     50000,
@@ -1002,7 +1002,7 @@
    "level": 3,
    "next": 250000,
    "maxed": false,
-   "progress": 0.44532
+   "progress": 0.40018
   },
   {
    "id": "pair-programmer",
@@ -1079,7 +1079,7 @@
    "unit": "tracked",
    "format": "hours",
    "description": "Coding time tracked by WakaTime",
-   "value": 256.0386111111111,
+   "value": 256.7361111111111,
    "tiers": [
     10,
     50,
@@ -1092,7 +1092,7 @@
    "level": 3,
    "next": 500,
    "maxed": false,
-   "progress": 0.5120772222222222
+   "progress": 0.5134722222222222
   },
   {
    "id": "marathon",
