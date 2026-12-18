@@ -641,18 +641,18 @@
 <text x="23" y="1459" font-size="11" fill="#fbbf24" font-weight="700" text-anchor="start" letter-spacing="1.1">TIME BY LANGUAGE</text>
 <text x="23" y="1499" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">Dart</text>
 <rect x="23" y="1504" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1504" width="309" height="6" rx="3" fill="#fbbf24"/>
-<text x="332" y="1499" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">94h 27m · 39%</text>
+<text x="332" y="1499" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">94h 38m · 39%</text>
 <text x="23" y="1533" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">C#</text>
-<rect x="23" y="1538" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1538" width="245.2505161916527" height="6" rx="3" fill="#fbbf24"/>
+<rect x="23" y="1538" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1538" width="244.74301941619336" height="6" rx="3" fill="#fbbf24"/>
 <text x="332" y="1533" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">74h 57m · 31%</text>
 <text x="23" y="1567" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">Python</text>
-<rect x="23" y="1572" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1572" width="122.61480631783289" height="6" rx="3" fill="#fbbf24"/>
+<rect x="23" y="1572" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1572" width="122.36107955796241" height="6" rx="3" fill="#fbbf24"/>
 <text x="332" y="1567" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">37h 29m · 16%</text>
 <text x="23" y="1601" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">Other</text>
-<rect x="23" y="1606" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1606" width="59.76599311744463" height="6" rx="3" fill="#fbbf24"/>
-<text x="332" y="1601" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">18h 16m · 8%</text>
+<rect x="23" y="1606" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1606" width="59.00290582485801" height="6" rx="3" fill="#fbbf24"/>
+<text x="332" y="1601" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">18h 04m · 8%</text>
 <text x="23" y="1635" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">JavaScript</text>
-<rect x="23" y="1640" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1640" width="51.55634871613871" height="6" rx="3" fill="#fbbf24"/>
+<rect x="23" y="1640" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1640" width="51.44966318848237" height="6" rx="3" fill="#fbbf24"/>
 <text x="332" y="1635" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">15h 45m · 7%</text>
 <rect x="366" y="1429" width="353" height="228" rx="16" fill="#121212" stroke="#262626"/>
 <text x="388" y="1459" font-size="11" fill="#b794ff" font-weight="700" text-anchor="start" letter-spacing="1.1">TIME BY EDITOR</text>
