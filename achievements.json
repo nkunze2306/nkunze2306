@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:20:16.101Z",
+ "updated": "2026-12-21T23:21:39.040Z",
  "login": "nkunze2306",
  "unlocked": 57,
  "total": 134,
@@ -21,20 +21,20 @@
   "stars": 2,
   "forks": 0,
   "maxRepoStars": 2,
-  "foreignRepos": 11,
-  "commits": 838,
+  "foreignRepos": 10,
+  "commits": 833,
   "nightCommits": 70,
   "earlyCommits": 1,
-  "weekendCommits": 120,
+  "weekendCommits": 115,
   "aiCommits": 266,
-  "linesAdded": 183788,
-  "linesDeleted": 40036,
-  "handLines": 118575,
+  "linesAdded": 183382,
+  "linesDeleted": 39791,
+  "handLines": 118169,
   "unicornCommits": 0,
   "christmasCommits": 0,
   "newYearCommits": 0,
   "languages": 22,
-  "topLanguageLines": 91392,
+  "topLanguageLines": 91190,
   "maxCommitsPerDay": 45,
   "activeDays": 182,
   "longestStreak": 13,
@@ -79,7 +79,7 @@
    "unit": "commits",
    "format": null,
    "description": "Total commits you authored",
-   "value": 838,
+   "value": 833,
    "tiers": [
     10,
     100,
@@ -91,7 +91,7 @@
    "level": 3,
    "next": 1000,
    "maxed": false,
-   "progress": 0.838
+   "progress": 0.833
   },
   {
    "id": "streak-keeper",
@@ -296,7 +296,7 @@
    "unit": "weekend commits",
    "format": null,
    "description": "Commits on Saturdays and Sundays",
-   "value": 120,
+   "value": 115,
    "tiers": [
     25,
     100,
@@ -306,7 +306,7 @@
    "level": 2,
    "next": 300,
    "maxed": false,
-   "progress": 0.4
+   "progress": 0.38333333333333336
   },
   {
    "id": "commit-storm",
@@ -511,7 +511,7 @@
    "unit": "other repos",
    "format": null,
    "description": "Repos of others you contributed to",
-   "value": 11,
+   "value": 10,
    "tiers": [
     1,
     3,
@@ -522,7 +522,7 @@
    "level": 4,
    "next": 25,
    "maxed": false,
-   "progress": 0.44
+   "progress": 0.4
   },
   {
    "id": "open-sourcerer",
@@ -765,7 +765,7 @@
    "unit": "lines",
    "format": null,
    "description": "Lines of code you added",
-   "value": 183788,
+   "value": 183382,
    "tiers": [
     1000,
     10000,
@@ -779,7 +779,7 @@
    "level": 4,
    "next": 500000,
    "maxed": false,
-   "progress": 0.367576
+   "progress": 0.366764
   },
   {
    "id": "refactorer",
@@ -811,7 +811,7 @@
    "unit": "lines",
    "format": null,
    "description": "Lines of code you deleted",
-   "value": 40036,
+   "value": 39791,
    "tiers": [
     1000,
     5000,
@@ -824,7 +824,7 @@
    "level": 3,
    "next": 50000,
    "maxed": false,
-   "progress": 0.80072
+   "progress": 0.79582
   },
   {
    "id": "polyglot",
@@ -901,7 +901,7 @@
    "unit": "lines",
    "format": null,
    "description": "Estimated lines in your biggest language",
-   "value": 91392,
+   "value": 91190,
    "tiers": [
     10000,
     50000,
@@ -911,7 +911,7 @@
    "level": 2,
    "next": 100000,
    "maxed": false,
-   "progress": 0.91392
+   "progress": 0.9119
   },
   {
    "id": "repo-builder",
@@ -990,7 +990,7 @@
    "unit": "lines",
    "format": null,
    "description": "Lines you wrote yourself, without AI co-author",
-   "value": 118575,
+   "value": 118169,
    "tiers": [
     10000,
     50000,
@@ -1002,7 +1002,7 @@
    "level": 3,
    "next": 250000,
    "maxed": false,
-   "progress": 0.4743
+   "progress": 0.472676
   },
   {
    "id": "pair-programmer",
