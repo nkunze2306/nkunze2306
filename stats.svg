@@ -42,15 +42,15 @@
 <text x="371.17333333333335" y="441" font-size="17" fill="#ffffff" font-weight="700" text-anchor="start">408k</text>
 <rect x="483.04" y="229" width="235.96" height="232" rx="16" fill="#121212" stroke="#262626"/>
 <text x="505.04" y="259" font-size="11" fill="#38bdf8" font-weight="700" text-anchor="start" letter-spacing="1.1">CODING TIME · ALL-TIME</text>
-<text x="505.04" y="317" font-size="32" fill="#ffffff" font-weight="800" text-anchor="start">272h 58m</text>
+<text x="505.04" y="317" font-size="32" fill="#ffffff" font-weight="800" text-anchor="start">273h 50m</text>
 <text x="505.04" y="339" font-size="11.5" fill="#6a6a6a" font-weight="400" text-anchor="start">tracked since 30 Apr 2026</text>
 <line x1="505.04" x2="697" y1="359" y2="359" stroke="#262626"/>
 <text x="505.04" y="385" font-size="12" fill="#9a9a9a" font-weight="400" text-anchor="start">Last 7 days</text>
-<text x="697" y="385" font-size="13" fill="#ffffff" font-weight="700" text-anchor="end">17h 54m</text>
+<text x="697" y="385" font-size="13" fill="#ffffff" font-weight="700" text-anchor="end">18h 46m</text>
 <text x="505.04" y="409" font-size="12" fill="#9a9a9a" font-weight="400" text-anchor="start">Daily average</text>
-<text x="697" y="409" font-size="13" fill="#ffffff" font-weight="700" text-anchor="end">2h 26m</text>
+<text x="697" y="409" font-size="13" fill="#ffffff" font-weight="700" text-anchor="end">2h 25m</text>
 <text x="505.04" y="433" font-size="12" fill="#9a9a9a" font-weight="400" text-anchor="start">Weekly average</text>
-<text x="697" y="433" font-size="13" fill="#ffffff" font-weight="700" text-anchor="end">8h 04m</text>
+<text x="697" y="433" font-size="13" fill="#ffffff" font-weight="700" text-anchor="end">8h 05m</text>
 <rect x="1" y="473" width="718" height="222" rx="16" fill="#121212" stroke="#262626"/>
 <text x="23" y="503" font-size="11" fill="#ff5c9a" font-weight="700" text-anchor="start" letter-spacing="1.1">LINES OF CODE · BY LANGUAGE</text><text x="697" y="503" font-size="12" fill="#9a9a9a" font-weight="400" text-anchor="end">155k counted · estimated for small commits</text>
 <rect x="23" y="517" width="172.42542643475338" height="10" rx="3" fill="#7355dd"/>
@@ -632,8 +632,8 @@
 <rect x="645.8" y="1309.9" width="21.1" height="67.1" rx="3" fill="#2f3340"/>
 <text x="656.3" y="1303.9" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="middle">3.4h</text>
 <text x="656.3" y="1393" font-size="10.5" fill="#6a6a6a" font-weight="400" text-anchor="middle">22</text>
-<rect x="672.9" y="1374.0" width="21.1" height="3.0" rx="3" fill="#2f3340"/>
-<text x="683.4" y="1368.0" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="middle">–</text>
+<rect x="672.9" y="1359.7" width="21.1" height="17.3" rx="3" fill="#2f3340"/>
+<text x="683.4" y="1353.7" font-size="10" fill="#9a9a9a" font-weight="400" text-anchor="middle">0.9h</text>
 <text x="683.4" y="1393" font-size="10.5" fill="#6a6a6a" font-weight="400" text-anchor="middle">23</text>
 <rect x="1" y="1429" width="353" height="228" rx="16" fill="#121212" stroke="#262626"/>
 <text x="23" y="1459" font-size="11" fill="#fbbf24" font-weight="700" text-anchor="start" letter-spacing="1.1">TIME BY LANGUAGE</text>
@@ -647,8 +647,8 @@
 <rect x="23" y="1572" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1572" width="126.2543340159166" height="6" rx="3" fill="#fbbf24"/>
 <text x="332" y="1567" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">39h 01m · 16%</text>
 <text x="23" y="1601" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">Other</text>
-<rect x="23" y="1606" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1606" width="77.31561234700051" height="6" rx="3" fill="#fbbf24"/>
-<text x="332" y="1601" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">23h 54m · 10%</text>
+<rect x="23" y="1606" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1606" width="80.12346127891283" height="6" rx="3" fill="#fbbf24"/>
+<text x="332" y="1601" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">24h 46m · 10%</text>
 <text x="23" y="1635" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">JavaScript</text>
 <rect x="23" y="1640" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="23" y="1640" width="56.05181912319077" height="6" rx="3" fill="#fbbf24"/>
 <text x="332" y="1635" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">17h 19m · 7%</text>
@@ -656,12 +656,12 @@
 <text x="388" y="1459" font-size="11" fill="#b794ff" font-weight="700" text-anchor="start" letter-spacing="1.1">TIME BY EDITOR</text>
 <text x="388" y="1499" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">Claude Code</text>
 <rect x="388" y="1504" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="388" y="1504" width="309" height="6" rx="3" fill="#b794ff"/>
-<text x="697" y="1499" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">205h 20m · 68%</text>
+<text x="697" y="1499" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">206h 13m · 68%</text>
 <text x="388" y="1533" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">Android Studio</text>
-<rect x="388" y="1538" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="388" y="1538" width="91.34119738267843" height="6" rx="3" fill="#b794ff"/>
+<rect x="388" y="1538" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="388" y="1538" width="90.95681165159971" height="6" rx="3" fill="#b794ff"/>
 <text x="697" y="1533" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">60h 42m · 20%</text>
 <text x="388" y="1567" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">Rider</text>
-<rect x="388" y="1572" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="388" y="1572" width="49.119960120612156" height="6" rx="3" fill="#b794ff"/>
+<rect x="388" y="1572" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="388" y="1572" width="48.913251512420636" height="6" rx="3" fill="#b794ff"/>
 <text x="697" y="1567" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="end">32h 39m · 11%</text>
 <text x="388" y="1601" font-size="12.5" fill="#e6e6e6" font-weight="400" text-anchor="start">IntelliJ IDEA</text>
 <rect x="388" y="1606" width="309" height="6" rx="3" fill="#2a2a2a"/><rect x="388" y="1606" width="6" height="6" rx="3" fill="#b794ff"/>
