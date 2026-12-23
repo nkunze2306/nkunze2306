@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:27:38.221Z",
+ "updated": "2026-12-23T19:25:56.825Z",
  "login": "nkunze2306",
  "unlocked": 58,
  "total": 134,
@@ -34,7 +34,7 @@
   "christmasCommits": 0,
   "newYearCommits": 0,
   "languages": 22,
-  "topLanguageLines": 78218,
+  "topLanguageLines": 78217,
   "maxCommitsPerDay": 45,
   "activeDays": 173,
   "longestStreak": 13,
@@ -43,7 +43,7 @@
   "monsterPRs": 19,
   "cleanSweeps": 8,
   "quickdraws": 83,
-  "wakaHours": 274.8727777777778,
+  "wakaHours": 275.1988888888889,
   "marathonHours": 5.886388888888889,
   "consistentDays": 12
  },
@@ -901,7 +901,7 @@
    "unit": "lines",
    "format": null,
    "description": "Estimated lines in your biggest language",
-   "value": 78218,
+   "value": 78217,
    "tiers": [
     10000,
     50000,
@@ -911,7 +911,7 @@
    "level": 2,
    "next": 100000,
    "maxed": false,
-   "progress": 0.78218
+   "progress": 0.78217
   },
   {
    "id": "repo-builder",
@@ -1079,7 +1079,7 @@
    "unit": "tracked",
    "format": "hours",
    "description": "Coding time tracked by WakaTime",
-   "value": 274.8727777777778,
+   "value": 275.1988888888889,
    "tiers": [
     10,
     50,
@@ -1092,7 +1092,7 @@
    "level": 3,
    "next": 500,
    "maxed": false,
-   "progress": 0.5497455555555556
+   "progress": 0.5503977777777779
   },
   {
    "id": "marathon",
