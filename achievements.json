@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:22:31.629Z",
+ "updated": "2026-12-23T02:25:44.007Z",
  "login": "nkunze2306",
  "unlocked": 57,
  "total": 134,
@@ -43,7 +43,7 @@
   "monsterPRs": 19,
   "cleanSweeps": 8,
   "quickdraws": 83,
-  "wakaHours": 272.965,
+  "wakaHours": 273.8327777777778,
   "marathonHours": 5.886388888888889,
   "consistentDays": 12
  },
@@ -1079,7 +1079,7 @@
    "unit": "tracked",
    "format": "hours",
    "description": "Coding time tracked by WakaTime",
-   "value": 272.965,
+   "value": 273.8327777777778,
    "tiers": [
     10,
     50,
@@ -1092,7 +1092,7 @@
    "level": 3,
    "next": 500,
    "maxed": false,
-   "progress": 0.5459299999999999
+   "progress": 0.5476655555555555
   },
   {
    "id": "marathon",
